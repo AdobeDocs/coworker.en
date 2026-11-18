@@ -11,6 +11,7 @@ auto-video-transcripts: true
 # CX Enterprise Coworker {#content}
 
 - [Coworker guide](home.md)
+- {hide-from-toc} [Global readiness](/help/global-readiness.md)
 - [Adobe CX Enterprise Coworker for AI Platforms](/help/ai-platforms.md)
 - Administration {#administration}
   - [Access control for Coworker](./administration/access-control.md)
