@@ -27,7 +27,39 @@ Use the following capabilities to work across languages and adapt content for yo
 | Multilingual conversations | Interact with Coworker Chat in a supported language and switch languages during a conversation. |
 | Content localization | Adapt content for the language and culture of your target market. |
 
-<!-- Confirm localized interface coverage, prompts, Project templates, and supported content formats before adding specific workflows or examples. -->
+<!-- Confirm final localized interface coverage, Project templates, and supported content formats. The examples show observed behavior, not complete localization. -->
+
+### Localized interface examples {#localized-interface-examples}
+
+Use the following French examples to distinguish interface labels from prompts and project content.
+
+The home page includes a French greeting and interface labels. Some suggested prompts remain in English in this example.
+
+![The home page displays a French greeting and interface labels alongside English suggested prompts.](./assets/global-readiness/welcome-home-page.png){zoomable="yes"}
+
+The [!UICONTROL Projects] page displays French navigation, controls, and status labels. Project and template names remain in English in this example.
+
+![The Projects page displays French controls and status labels alongside English project and template names.](./assets/global-readiness/projects-in-french.png){zoomable="yes"}
+
+Within a project, some interface labels appear in French, while workflow step names remain in English.
+
+![A project workflow displays French status labels and English workflow step names.](./assets/global-readiness/projects-workflow-in-french.png){zoomable="yes"}
+
+### Use a localized prompt {#use-localized-prompt}
+
+Use a prompt in your supported language to start a conversation.
+
+1. Find a prompt in your language.
+
+   This French example includes a prompt to create an audience of high value loyalty members in California.
+
+   ![The prompt list includes a French audience creation prompt alongside prompts in English.](./assets/global-readiness/prompt-in-french.png){zoomable="yes"}
+
+1. Select the prompt and review the response.
+
+   In this example, Coworker Chat responds in French and identifies reusable audiences.
+
+   ![Coworker Chat responds in French to the selected audience creation prompt and reports seven matching audiences.](./assets/global-readiness/prompt-response-in-french.png){zoomable="yes"}
 
 ## Supported languages {#supported-languages}
 
@@ -52,11 +84,33 @@ Coworker Chat uses your Adobe account language preference as the initial default
 
 To switch languages during a conversation, write your next message in another supported language.
 
+### Start a French conversation {#start-french-conversation}
+
+Write in French to interact with Coworker Chat in French.
+
+- Send `Bonjour!` to start the conversation.
+
+  ![Coworker Chat responds in French to the greeting Bonjour.](./assets/global-readiness/french-conversation.png){zoomable="yes"}
+
+### Switch conversation languages {#switch-conversation-languages}
+
+Continue the same conversation in another supported language without changing the interface language.
+
+1. Ask in French for three benefits of personalization for customers.
+
+   ![Coworker Chat answers a French question with three benefits of personalization for customers.](./assets/global-readiness/continue-conversation-in-french.png){zoomable="yes"}
+
+1. Ask in Spanish to turn those three points into a short paragraph for a marketing team.
+
+   The response switches to Spanish, while the input field label remains in French.
+
+   ![Coworker Chat responds in Spanish to a followup request while the input field label remains in French.](./assets/global-readiness/switch-to-spanish.png){zoomable="yes"}
+
 ### Unsupported languages {#unsupported-languages}
 
-If you write in an unsupported language, Coworker Chat displays an error message instead of responding in that language. It continues in the last supported language used in the conversation.
+Use a language from the supported language list when you interact with Coworker Chat.
 
-<!-- Confirm fallback behavior when no supported language has been used, including an unsupported initial account preference. Confirm whether language preferences persist across new conversations. Do not add error wording or account preference procedures without verification. -->
+<!-- Verification pending: The unsupported language test did not establish the expected error or fallback behavior. Confirm behavior before documenting an error message or continuation in the last supported language. Also confirm fallback for an unsupported initial account preference and preference persistence across new conversations. -->
 
 ## Language availability {#language-availability}
 
