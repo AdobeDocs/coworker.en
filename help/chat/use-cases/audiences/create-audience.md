@@ -87,13 +87,11 @@ Define the membership criteria, review the estimated count, and confirm the buil
 
 1. Confirm that you want Coworker to create the audience.
 
-   Review the audience name, identity settings, membership filter, and estimated count. If Coworker explains that the SQL narrows your criteria, ask for changes if needed before you confirm.
+   Review the audience name, identity settings, membership filter, and estimated count. If Coworker reports that the SQL narrows your criteria, review the difference and ask for any changes before you confirm.
 
    Creating the audience consumes Data Distiller compute hours and starts only after you confirm. Recurring refreshes require separate approval.
 
-   Coworker returns a query ID while the request runs in the background on a dedicated Data Distiller cluster. It typically takes 5 to 15 minutes but can take up to about 30 minutes. You can check the status in the conversation, return later for an update, or submit another audience request in parallel.
-
-   After you confirm, Coworker returns a query ID. Audience creation runs in the background on a dedicated Data Distiller cluster and typically takes 5 to 15 minutes, though it can take up to about 30 minutes. You can stay in the conversation while Coworker checks the status or return later and ask for an update. Coworker uses the query ID to check progress. You can also submit other audience requests to run in parallel.
+   Coworker returns a query ID and runs the request in the background on a dedicated Data Distiller cluster. The request typically takes 5 to 15 minutes but can take up to about 30 minutes. You can check progress in the conversation, return later for an update, or submit other audience requests in parallel.
 
 ### Step 6: Review the result
 
