@@ -68,13 +68,11 @@ Define the membership criteria, review the estimated count, and confirm the buil
 
    If you already have a `SELECT` statement that defines audience membership, paste it into the conversation instead. Coworker validates its syntax with Query Service.
 
-### Step 2: Review the membership filter and estimated count
+1. Review the membership filter and estimated count.
 
-Check whether the membership filter matches your request and review the estimated count. Review any numeric warnings about sparsely populated filter columns to understand which records the filter excludes and how that affects the estimate. If the filter does not match your request, ask Coworker to revise it before you continue.
+   Check that the filter matches your request. If a column used by the filter is sparsely populated, Coworker reports how many rows contain a value. This can help explain a lower count than you expected. If the filter doesn't match your request, ask Coworker to revise it before you continue.
 
-Coworker writes the `SELECT` statement using only columns it confirmed are present in the data. It returns one row per identity, using `DISTINCT` or `GROUP BY` on the identity column.
-
-Coworker validates the SQL syntax with Query Service before it builds anything. It calculates an estimated count of distinct qualifying identities with `COUNT(DISTINCT identity)` and the final filter. This estimate does not consume Data Distiller compute hours.
+   Coworker validates the SQL syntax with Query Service and uses `DISTINCT` or `GROUP BY` to return one row per identity. It applies the final filter and uses `COUNT(DISTINCT identity)` to estimate how many distinct identities qualify. This estimate does not consume Data Distiller compute hours.
 
 ### Step 3: Provide the audience details
 
