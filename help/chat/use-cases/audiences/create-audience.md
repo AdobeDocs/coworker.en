@@ -87,25 +87,13 @@ Define the membership criteria, review the estimated count, and confirm the buil
 
 1. Confirm that you want Coworker to create the audience.
 
-   Before you confirm, review the audience name, identity settings, membership filter, and estimated count. If the SQL narrows your criteria, Coworker explains what changed. For example, it might use a different column or approximate a value in your filter. If the change excludes people you intended to include, ask Coworker to revise the filter.
+   Review the audience name, identity settings, membership filter, and estimated count. If Coworker explains that the SQL narrows your criteria, ask for changes if needed before you confirm.
 
-   Creating the audience consumes Data Distiller compute hours. Coworker starts only after you confirm. You approve any recurring refreshes separately.
+   Creating the audience consumes Data Distiller compute hours and starts only after you confirm. Recurring refreshes require separate approval.
 
-   For example, Coworker might ask:
+   Coworker returns a query ID while the request runs in the background on a dedicated Data Distiller cluster. It typically takes 5 to 15 minutes but can take up to about 30 minutes. You can check the status in the conversation, return later for an update, or submit another audience request in parallel.
 
-   > Create `dog_food_lapsed_90d` with an estimated 12,480 distinct qualifying identities? Creating this audience consumes Data Distiller compute hours and typically takes 5 to 15 minutes, sometimes up to about 30 minutes. Proceed?
-
-   After you confirm, Coworker returns a query ID and creates the audience in the background on a dedicated Data Distiller cluster. You can stay in the conversation while Coworker checks the status or return later and ask, "What happened to my audience request?" Coworker uses the query ID to check the status. You can also submit other audiences for creation while this one runs.
-
-### Step 5: Monitor the build
-
-Coworker submits the build and returns a query ID. The build runs in the background on a dedicated Data Distiller cluster. It typically takes 5 to 15 minutes, sometimes up to about 30 minutes.
-
-While the build runs, you can:
-
-- Wait in the conversation while Coworker checks the status.
-- Leave and come back later. Ask something like "What happened to my audience build?" and Coworker resumes from the query ID.
-- Submit several audiences at once. They build in parallel.
+   After you confirm, Coworker returns a query ID. Audience creation runs in the background on a dedicated Data Distiller cluster and typically takes 5 to 15 minutes, though it can take up to about 30 minutes. You can stay in the conversation while Coworker checks the status or return later and ask for an update. Coworker uses the query ID to check progress. You can also submit other audience requests to run in parallel.
 
 ### Step 6: Review the result
 
