@@ -24,6 +24,7 @@ auto-video-transcripts: true
     - Data Insights {#data-insights}
       - [About analyzing data](./chat/use-cases/data-insights/analytics-overview.md)
       - [Get started analyzing data](./chat/use-cases/data-insights/analytics-chat.md)
+      - [Execute queries](./chat/use-cases/data-insights/sql-execution.md)
       - Intelligent implementation and administration {#intelligent-implementation-and-administration}
         - [Overview](./chat/use-cases/data-insights/data-governance-and-validation.md)
         - [Plan your implementation](./chat/use-cases/data-insights/implementation-guide.md)
@@ -55,6 +56,7 @@ auto-video-transcripts: true
     - Audiences {#audiences}
       - [Assess platform health and build audiences](./chat/use-cases/audiences/create-audience-from-natural-language.md)
       - [From idea to activation-ready audience](./chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker.md)
+      - [Create an audience with SQL](./chat/use-cases/audiences/create-audience.md)
       - [Why did my audience spike/drop?](./chat/use-cases/audiences/why-your-audience-size-changed.md)
     - Journeys {#journeys}
       - [Create a journey using natural language](./chat/use-cases/journeys/create-journey-from-natural-language.md)
