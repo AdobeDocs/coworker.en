@@ -1,10 +1,10 @@
 ---
-title: Execute Queries in Coworker
+title: Execute Query in Coworker
 description: Learn how to run read-only SQL queries in Coworker, understand execution limits, and troubleshoot query results and failures.
 keywords: Coworker, Execute Query, SQL, Query Service, read-only queries
 solution: Experience Platform,Real-Time Customer Data Platform,CX Enterprise
 ---
-# Execute queries in Coworker
+# Execute Query in Coworker
 
 >[!AVAILABILITY]
 >
@@ -36,11 +36,11 @@ The following limits apply to Execute Query.
 
 ### Runtime {#runtime}
 
-Execute Query runs on a warm interactive Query Service cluster at negligible cost. Creating an audience and running each scheduled audience refresh consume Data Distiller compute hours.
-
 Coworker waits up to 10 minutes for a query result. If the query reaches that timeout, Coworker closes the connection without returning a result. The timeout alone does not confirm whether Query Service canceled the query.
 
 To reduce runtime, add filters, narrow the date range, or select only the columns you need.
+
+Execute Query runs on a warm interactive Query Service cluster at negligible cost. Creating an audience and running each scheduled audience refresh consume Data Distiller compute hours.
 
 ### Result size {#result-size}
 
@@ -63,9 +63,11 @@ If the pool is full, Coworker waits and retries once automatically.
 
 ## Data access and permissions {#data-access}
 
-Execute Query uses your existing Adobe Experience Platform permissions. You can query only the data your Adobe identity can access.
+You can query only the data you already have permission to access in Adobe Experience Platform.
 
 ## Troubleshoot SQL execution {#troubleshoot}
+
+Use this table if your query fails or returns fewer rows than expected.
 
 | Issue | Cause | What to do |
 | --- | --- | --- |
