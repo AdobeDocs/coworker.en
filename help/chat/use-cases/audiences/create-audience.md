@@ -10,9 +10,9 @@ solution: Experience Platform,Real-Time Customer Data Platform,CX Enterprise
 >
 >Create Audience is available in limited capacity until February 1, 2027. If you need access before then, contact your account team.
 
-To create an Adobe Experience Platform audience from your Data Distiller datasets, use Create Audience in Adobe CX Enterprise Coworker. Describe the membership criteria or supply SQL, review the membership filter and estimated count, then confirm the Data Distiller `CREATE AUDIENCE` build.
+Turn customer data in your data lake into an Adobe Experience Platform audience for a campaign. In Adobe CX Enterprise Coworker, describe who should qualify or supply your own SQL. You can check the membership criteria and estimated audience size without consuming Data Distiller compute hours before you [create the audience](#create-an-audience).
 
-After the build, you can check the result and optionally authorize a recurring refresh schedule.
+To keep membership current as customers qualify or drop out, [schedule recurring refreshes](#keep-updated).
 
 ## Prerequisites {#prerequisites}
 
@@ -58,7 +58,7 @@ Use the table to see which tasks require a different workflow and which you can 
 
 ## Create an audience {#create-an-audience}
 
-Define the membership criteria, review the estimated count, and confirm the build before you check its result.
+You can review and revise the audience criteria before committing Data Distiller compute hours. Coworker starts creating the audience only after you confirm.
 
 1. In Coworker, describe the audience you want to create. For example:
 
@@ -66,7 +66,7 @@ Define the membership criteria, review the estimated count, and confirm the buil
 
    Coworker identifies the relevant datasets and asks you to confirm which one you mean if a dataset name is ambiguous. It checks which columns contain data before using them in the query.
 
-   If you already have a `SELECT` statement that defines audience membership, paste it into the conversation instead. Coworker validates its syntax with Query Service.
+   If you already have a `SELECT` statement that defines audience membership, paste it into the conversation instead.
 
 1. Review the membership filter and estimated count.
 
