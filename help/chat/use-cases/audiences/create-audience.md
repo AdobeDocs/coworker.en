@@ -41,8 +41,6 @@ Use source datasets to define audiences such as the following:
 
 - Lapsed buyers derived from an imported ERP or POS transaction dataset.
 - Store visitors from an offline footfall dataset joined to a CRM extract.
-- Vehicle owners due for service, based on a service-history dataset.
-- Pet owners whose next treatment date falls in a given window.
 
 ### Keep a recurring audience current
 
@@ -50,14 +48,6 @@ Refresh audiences whose membership changes over time. For example:
 
 - Customers with a birthday in the next seven days, refreshed daily.
 - Loyalty members who dropped a tier this month, refreshed monthly.
-- Carts abandoned in the last 48 hours with a value over $100, refreshed daily.
-
-### Move faster from query to audience
-
-Start with SQL or a plain-language request:
-
-- Analysts can supply Data Distiller SQL to create an audience from chat.
-- Marketers can describe membership criteria in plain language and review the generated filter before confirming the build.
 
 ## When not to use Create Audience {#not-a-fit}
 
@@ -87,16 +77,11 @@ If you already have SQL, paste it instead. Coworker validates it.
 
 ### Step 2: Review the membership filter and estimated count
 
-Coworker writes the `SELECT` statement that defines membership. Coworker:
+Check whether the membership filter matches your request and review the estimated count. Review any numeric warnings about sparsely populated filter columns to understand which records the filter excludes and how that affects the estimate. If the filter does not match your request, ask Coworker to revise it before you continue.
 
-- Uses only columns it confirmed are present in the data.
-- Returns exactly one row per identity, using `DISTINCT` or `GROUP BY` on the identity column. A customer with three qualifying orders is one member, not three.
-- Projects the identity into a root-level string column in the `SELECT` output, using an alias for a nested source field and automatically casting numeric IDs to string.
-- Validates the syntax with Query Service before it builds anything.
-- Calculates an estimated count of distinct qualifying identities with `COUNT(DISTINCT identity)` and the final filter. This estimate does not consume Data Distiller compute hours.
-- Warns you if a filter column is sparsely populated, with numbers. For example: "Only 34% of rows have a value for nextTreatmentDate, so this filter excludes the rest."
+Coworker writes the `SELECT` statement using only columns it confirmed are present in the data. It returns one row per identity, using `DISTINCT` or `GROUP BY` on the identity column.
 
-Review the membership filter and estimated count. If the filter does not match your request, ask Coworker to revise it before you continue.
+Coworker validates the SQL syntax with Query Service before it builds anything. It calculates an estimated count of distinct qualifying identities with `COUNT(DISTINCT identity)` and the final filter. This estimate does not consume Data Distiller compute hours.
 
 ### Step 3: Provide the audience details
 
@@ -113,11 +98,11 @@ Coworker does not guess the identity namespace. Confirm the namespace that match
 
 ### Step 4: Confirm the build
 
-Review the audience name, identity settings, membership filter, and estimated count before you confirm. The initial build consumes Data Distiller compute hours and starts only after your explicit approval. For example:
+If the SQL is narrower than your request, for example because Coworker substituted a column or approximated a bound, Coworker discloses the difference before you confirm.
+
+Review any disclosed differences along with the audience name, identity settings, membership filter, and estimated count before you approve the build. The initial build consumes Data Distiller compute hours and starts only after your explicit approval. Approval of this build does not authorize recurring refreshes. For example:
 
 > Create `dog_food_lapsed_90d` with an estimated count of 12,480 distinct qualifying identities? This one-time build consumes Data Distiller compute hours and typically takes 5 to 15 minutes, sometimes up to about 30 minutes. Proceed?
-
-If the SQL is narrower than your request, for example because Coworker substituted a column or approximated a bound, Coworker discloses the difference before you confirm. Approval of this build does not authorize recurring refreshes.
 
 ### Step 5: Wait for the build
 
@@ -139,12 +124,16 @@ If the build fails, Coworker relays the platform's error message exactly as retu
 
 ## Keep an audience updated {#keep-updated}
 
-After the initial build, you can optionally authorize recurring refreshes. Ask Coworker, for example, "Refresh this audience daily at 06:00 UTC." Coworker then:
+After the initial build, you can optionally authorize recurring refreshes. To set up a schedule:
 
-1. Assembles a refresh statement that overwrites the audience membership with the current query result. Members who no longer qualify drop out, new qualifiers are added, and stale members don't accumulate.
-2. Saves the statement as a Query Service template.
-3. Confirms the cadence, such as daily, weekly, or monthly, and the run time. Schedule times are in UTC. For open-ended schedules, Coworker asks you to acknowledge that the schedule runs indefinitely.
-4. Asks you to authorize the schedule separately from the initial build. Each scheduled run consumes Data Distiller compute hours and replaces the full audience membership. Coworker creates the schedule only after you confirm.
+1. Request a refresh schedule, for example, "Refresh this audience daily at 06:00 UTC."
+1. Review the cadence, such as daily, weekly, or monthly, and the run time. Schedule times are in UTC.
+
+    Each scheduled run consumes Data Distiller compute hours and replaces the full audience membership with the current query result. Members who no longer qualify are removed, new qualifiers are added, and stale members don't accumulate. For an open-ended schedule, acknowledge that it runs indefinitely.
+
+1. Authorize the recurring schedule separately from the initial build. Coworker creates the schedule only after you confirm.
+
+Coworker assembles the refresh statement and saves it as a Query Service template.
 
 After you create the schedule, you can ask Coworker to:
 
