@@ -18,10 +18,9 @@ After the build, you can check the result and optionally authorize a recurring r
 
 Before you create an audience, confirm the following:
 
-- You have a Data Distiller entitlement.
-- Create Audience is enabled for your organization. Capability enablement is checked separately from Data Distiller entitlement.
-- The data you want to use is in a Data Distiller dataset. Attributes that aren't in a Data Distiller dataset, such as Profile attributes, can't be used in the audience definition.
-- The identity column is a root-level string column in the `SELECT` output. A nested source field can serve as the identity if the query projects it into a root-level string alias. Coworker casts numeric IDs to string automatically.
+- Your organization must have both a Data Distiller entitlement and access to SQL audience creation in Coworker.
+- The fields you use to define audience membership must be present in one or more data lake datasets you can query with Query Service. A field available only in Real-Time Customer Profile can't be used in the query.
+- The `SELECT` output must include the identity as a root-level string column. A nested source field can serve as the identity if the query projects it into a root-level string alias. Coworker casts numeric IDs to string automatically.
 
 ## When to use Create Audience {#when-to-use}
 
@@ -37,20 +36,22 @@ Use SQL to define membership across datasets and calculations. For example:
 
 ### Build audiences from raw data in the data lake
 
-Use imported ERP or POS transactions to identify lapsed buyers, or join offline footfall data with a CRM extract to identify store visitors. Service records can help you find vehicle owners whose vehicles are due for service. Treatment dates can help you find pet owners whose pets are due for treatment within a given date range.
+Transaction data imported from enterprise resource planning (ERP) or point-of-sale (POS) systems can help you identify lapsed buyers. To identify store visitors, join store visit data with customer records from your customer relationship management (CRM) system. You can also build audiences based on upcoming dates, such as vehicle owners due for a service appointment or pet owners whose pets are due for treatment within a given date range.
 
 ### Keep a recurring audience current
 
-Choose a refresh schedule based on how you define membership. A daily refresh can capture customers with birthdays in the next seven days or shoppers who abandoned a cart worth more than $100 in the past 48 hours. A monthly refresh can identify loyalty members who dropped a tier that month.
+Choose how often to refresh audience membership. For example, refresh daily to identify customers with birthdays in the next seven days or shoppers who abandoned a cart worth more than $100 in the past 48 hours. Refresh monthly to identify loyalty members who dropped a tier that month.
 
 ## When not to use Create Audience {#not-a-fit}
+
+Use the table to see which tasks require a different workflow and which you can address by adjusting your query or refresh schedule.
 
 | Need | Why it doesn't fit | Alternative |
 | --- | --- | --- |
 | Real-time or streaming audiences | Builds are batch and take minutes, not seconds. | Use streaming or edge segmentation in Segment Builder. |
 | Edit an existing audience's definition from chat | Coworker can't change an existing definition. | Recreate the audience under a new name. |
 | Delete an audience from chat | Deleting audiences isn't available in Coworker. | Delete the audience in the **[!UICONTROL Audiences]** UI. |
-| Add members incrementally | A refresh always replaces the full membership. | Define the full membership in the query. |
+| Add members incrementally | Each refresh replaces the full audience membership with the query result. | Write the query to return everyone who should belong to the audience after the refresh. |
 | Identity that remains nested in the `SELECT` output | The platform requires a root-level string column in the output. | Project the nested source field into a root-level string alias. Coworker casts numeric IDs to string automatically. |
 | Refresh more often than once per hour | Sub-hourly refreshes aren't supported. | Choose a supported cadence, such as daily, weekly, or monthly. |
 | Rule-based audiences on Profile attributes | These are created with a separate skill. | Use the rule-based audience creation skill, which works through Segment Builder. |
@@ -118,26 +119,28 @@ If the build fails, Coworker relays the platform's error message exactly as retu
 
 ## Keep an audience updated {#keep-updated}
 
-After the initial build, you can ask Coworker to refresh the audience on a schedule. For example, "Refresh this audience daily at 06:00 UTC." Coworker saves the refresh statement as a Query Service template.
+If scheduled refreshes are enabled for your organization, you can ask Coworker to refresh the audience after the initial build. For example, "Refresh this audience daily at 06:00 UTC." Coworker saves the refresh statement as a Query Service template.
 
 Review the refresh frequency (for example, daily, weekly, or monthly) and the scheduled time in UTC. Each run consumes Data Distiller compute hours and replaces the full audience membership with the current query result. Newly qualifying members are added, and members who no longer qualify are removed.
 
-For an open-ended schedule, acknowledge that it will run indefinitely. The recurring schedule requires separate approval from the initial build. Coworker creates the schedule after you confirm.
+Coworker asks for separate approval before scheduling refreshes. If you choose a schedule with no end date, confirm that you want it to run until you stop it.
 
 You can ask Coworker to list your schedules, pause a schedule, change its frequency, delete it, or subscribe to failure alerts. Deleting a schedule stops future refreshes. The audience itself remains available.
 
 ## Troubleshoot {#troubleshoot}
 
+Use this table to identify and resolve common issues with SQL audiences in Coworker.
+
 | Issue | Cause | What to do |
 | --- | --- | --- |
-| The estimated count is lower than you expect | A filter column is sparsely populated. | Review the warning from Coworker, then change the filter or use a different column. |
+| The estimated count is lower than you expect | Some records might have no value in a column used by the filter. | Check for a warning about missing values. If the filter excludes records you expected to include, ask Coworker to revise it. |
 | The build fails with "column not found" | The query references a column that isn't in the dataset. | Update the request or SQL to use a column Coworker confirmed in the data. |
 | The build fails with a duplicate audience name | Another audience in the sandbox already uses the name. Names are case-insensitive. | Use a different audience name. |
 | The build fails because of the identity column | The identity column isn't a root-level string column in the `SELECT` output. | Project the identity into a root-level string alias in the output, even if the source field is nested. Coworker casts numeric IDs to string automatically. |
 | You need to change an audience definition | Coworker can't edit an existing definition. | Recreate the audience under a new name. |
 | You need to delete an audience | Coworker doesn't delete audiences. | Delete the audience in the **[!UICONTROL Audiences]** UI. |
-| The build or refresh can't start | A Data Distiller entitlement is required. | Contact your Adobe administrator to verify your entitlement and review the reported error. |
-| Create Audience is unavailable | Capability enablement is checked separately from Data Distiller entitlement. An unavailable skill alone does not establish that entitlement is missing. | Contact your Adobe administrator to check capability enablement separately from entitlement. |
+| Audience creation or refresh fails to start | Your organization might lack the required Data Distiller entitlement. | Review the error in Coworker. If you're unsure whether your organization has the entitlement, ask your Adobe administrator to verify it. |
+| You can't create SQL audiences in Coworker | Your organization might have a Data Distiller entitlement but still need access to SQL audience creation in Coworker. | During the limited release, contact your Adobe account team to request access. |
 
 ## Related information {#related-information}
 
