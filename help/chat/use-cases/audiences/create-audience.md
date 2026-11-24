@@ -98,7 +98,7 @@ Review any disclosed differences along with the audience name, identity settings
 
 > Create `dog_food_lapsed_90d` with an estimated count of 12,480 distinct qualifying identities? This one-time build consumes Data Distiller compute hours and typically takes 5 to 15 minutes, sometimes up to about 30 minutes. Proceed?
 
-### Step 5: Wait for the build
+### Step 5: Monitor the build
 
 Coworker submits the build and returns a query ID. The build runs in the background on a dedicated Data Distiller cluster. It typically takes 5 to 15 minutes, sometimes up to about 30 minutes.
 

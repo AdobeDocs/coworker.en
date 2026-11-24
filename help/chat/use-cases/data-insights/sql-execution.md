@@ -12,6 +12,8 @@ solution: Experience Platform,Real-Time Customer Data Platform,CX Enterprise
 
 To answer questions about your Adobe Experience Platform data, use Execute Query in Adobe CX Enterprise Coworker. Execute Query returns read-only results from Query Service and does not modify your data. The following sections describe supported SQL, execution limits, data access, and troubleshooting.
 
+For example, enter "Run this query: `SELECT COUNT(*) FROM <dataset_name>`." Replace `<dataset_name>` with your dataset name.
+
 ## Supported statements {#read-only}
 
 Execute Query accepts a single `SELECT` or `WITH ... SELECT` statement per request. It rejects statements that write or change data and requests that contain more than one statement.
@@ -42,7 +44,7 @@ To reduce runtime, narrow the query by adding filters, selecting only the column
 
 ### Result size {#result-size}
 
-The read-only results returned by Execute Query have the following row limits. These limits are separate from the five-row query preview.
+The read-only results returned by Execute Query have the following row limits. [SQL Data Preparation](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) shows a five-row preview while you refine a query. The table below gives the limits for Execute Query results.
 
 | Setting | Value |
 | --- | --- |
