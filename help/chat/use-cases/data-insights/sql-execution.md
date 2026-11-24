@@ -36,11 +36,11 @@ The following limits apply to Execute Query.
 
 ### Runtime {#runtime}
 
-Queries run on a warm interactive Query Service cluster. Coworker waits for the query to complete, subject to the timeout.
+Execute Query runs on a warm interactive Query Service cluster at negligible cost. Creating an audience and running each scheduled audience refresh consume Data Distiller compute hours.
 
-Every query has a hard timeout of 10 minutes. This matches the Query Service UI limit. When a query reaches the timeout, Coworker closes the connection and the query stops.
+Coworker waits up to 10 minutes for a query result. If the query reaches that timeout, Coworker closes the connection without returning a result. The timeout alone does not confirm whether Query Service canceled the query.
 
-To reduce runtime, narrow the query by adding filters, selecting only the columns you need, or limiting the date range.
+To reduce runtime, add filters, narrow the date range, or select only the columns you need.
 
 ### Result size {#result-size}
 
