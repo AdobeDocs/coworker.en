@@ -57,22 +57,22 @@ If you need the total number of matching records, ask Coworker to run a `COUNT(*
 
 ### Concurrency {#concurrency}
 
-Execute Query shares the sandbox's interactive Query Service session pool with the Query Service UI. Activity in either interface can exhaust the available sessions.
+Execute Query and the Query Service UI share the interactive session pool for the sandbox. Queries from either interface can use all available sessions.
 
-If the pool is full, Coworker automatically backs off and retries once.
+If the pool is full, Coworker waits and retries once automatically. If the pool is still full after that retry, run the query again later.
 
 ## Data access and permissions {#data-access}
 
-Coworker runs queries with the access tied to your Adobe identity. You can query only the data that you're already entitled to in Experience Platform.
+Execute Query uses the permissions associated with your Adobe identity. You can query only the data you have permission to access in the sandbox where the query runs.
 
 ## Troubleshoot SQL execution {#troubleshoot}
 
 | Issue | Cause | What to do |
 | --- | --- | --- |
 | Query is rejected | The input isn't a single `SELECT` or `WITH ... SELECT` statement, or it contains a write operation such as `INSERT`, CTAS, or `DROP`. | Rewrite the request as a single read-only `SELECT` or `WITH ... SELECT` statement. For dataset creation outside Execute Query, see [Generate output datasets from query results](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets). |
-| Query stops after 10 minutes | The query reached the 10-minute timeout and the connection was closed. | Add filters, reduce the date range, or select fewer columns, then run the query again. |
-| Results are flagged as truncated | The query returned more rows than the selected limit. | Aggregate or filter the data so it returns fewer rows. The maximum limit is 10,000 rows. To save results as a dataset, see [Generate output datasets from query results](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets). |
-| Query fails because the session pool is full | Other users or queries are using the shared Query Service session pool. | Coworker backs off and retries once automatically. If the retry fails, run the query again later. |
+| Coworker times out after 10 minutes without returning a result | Coworker reached its wait limit and closed the connection. | Add filters, narrow the date range, or select fewer columns before running the revised query. |
+| Results are flagged as truncated | More rows matched than the selected result limit allows. | For a total, run a `COUNT(*)` query with the same filters. To inspect individual rows, narrow the query. For the default and maximum row limits, see [Result size](#result-size). |
+| Coworker reports that the session pool is full after retrying | All interactive sessions in the sandbox were still in use when Coworker retried. | Run the query again later. Coworker has already retried once automatically. |
 
 ## Related information {#related-information}
 
