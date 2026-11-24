@@ -10,9 +10,9 @@ solution: Experience Platform,Real-Time Customer Data Platform,CX Enterprise
 >
 >Execute Query is available in limited capacity until February 1, 2027. If you need access before then, contact your account team.
 
-To answer questions about your Adobe Experience Platform data, use Execute Query in Adobe CX Enterprise Coworker. Execute Query returns read-only results from Query Service and does not modify your data. The following sections describe supported SQL, execution limits, data access, and troubleshooting.
+To answer a question about your Adobe Experience Platform data, ask it in Adobe CX Enterprise Coworker. You can review the SQL and use Execute Query to get the answer in the same conversation. Execute Query runs read-only queries in Query Service.
 
-For example, you can ask Coworker, "How many records are in my `web_events` dataset?". Review the SQL that Coworker generates, then ask it to run the query. Coworker returns the record count in the conversation.
+For example, ask "How many records are in my `web_events` dataset?" Review the SQL that Coworker generates, then ask Coworker to run it. The query returns one row containing the total number of records in the dataset.
 
 ## Supported statements {#read-only}
 
@@ -44,14 +44,14 @@ To reduce runtime, add filters, narrow the date range, or select only the column
 
 ### Result size {#result-size}
 
-[SQL Data Preparation](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) shows a five-row preview while you refine a query. When you run the query with Execute Query, the following limits apply to the rows Coworker returns.
+While you refine a query, [SQL Data Preparation](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) can preview up to five rows. When you run the query with Execute Query, the following limits apply to the result.
 
 | Setting | Value |
 | --- | --- |
 | Default row limit | 1,000 rows |
 | Maximum row limit | 10,000 rows |
 
-If more rows match than the selected limit allows, Coworker returns rows up to that limit and flags the result as truncated. A truncated result contains only some of the matching rows. A result with exactly as many rows as the limit can still be complete.
+If the query produces more result rows than the limit allows, Coworker returns only the rows up to that limit. A result with exactly as many rows as the limit can still be complete.
 
 If you need the total number of matching records, ask Coworker to run a `COUNT(*)` query with the same filters. To see totals by category, aggregate the data with `GROUP BY`. To inspect individual records, narrow the query with a filter. To save query results as a dataset, see [Generate output datasets from query results](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
 
@@ -59,20 +59,20 @@ If you need the total number of matching records, ask Coworker to run a `COUNT(*
 
 Execute Query and the Query Service UI share the interactive session pool for the sandbox. Queries from either interface can use all available sessions.
 
-If the pool is full, Coworker waits and retries once automatically. If the pool is still full after that retry, run the query again later.
+If the pool is full, Coworker waits and retries once automatically.
 
 ## Data access and permissions {#data-access}
 
-Execute Query uses the permissions associated with your Adobe identity. You can query only the data you have permission to access in the sandbox where the query runs.
+Execute Query uses your existing Adobe Experience Platform permissions. You can query only the data your Adobe identity can access.
 
 ## Troubleshoot SQL execution {#troubleshoot}
 
 | Issue | Cause | What to do |
 | --- | --- | --- |
-| Query is rejected | The input isn't a single `SELECT` or `WITH ... SELECT` statement, or it contains a write operation such as `INSERT`, CTAS, or `DROP`. | Rewrite the request as a single read-only `SELECT` or `WITH ... SELECT` statement. For dataset creation outside Execute Query, see [Generate output datasets from query results](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets). |
+| Coworker rejects the SQL statement | The request contains multiple statements or an unsupported statement. | Rewrite the query as a single `SELECT` or `WITH ... SELECT` statement. See [Supported statements](#read-only). |
 | Coworker times out after 10 minutes without returning a result | Coworker reached its wait limit and closed the connection. | Add filters, narrow the date range, or select fewer columns before running the revised query. |
-| Results are flagged as truncated | More rows matched than the selected result limit allows. | For a total, run a `COUNT(*)` query with the same filters. To inspect individual rows, narrow the query. For the default and maximum row limits, see [Result size](#result-size). |
-| Coworker reports that the session pool is full after retrying | All interactive sessions in the sandbox were still in use when Coworker retried. | Run the query again later. Coworker has already retried once automatically. |
+| You receive fewer rows than expected | The query may have produced more rows than the [result limit](#result-size) allows. | For a total, ask Coworker to count the matching records with `COUNT(*)` and the same filters. To inspect individual records, narrow the query. |
+| The query fails because the session pool is full | All interactive sessions are in use. | Run the query again later. |
 
 ## Related information {#related-information}
 
