@@ -44,18 +44,16 @@ To reduce runtime, narrow the query by adding filters, selecting only the column
 
 ### Result size {#result-size}
 
-The read-only results returned by Execute Query have the following row limits. [SQL Data Preparation](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) shows a five-row preview while you refine a query. The table below gives the limits for Execute Query results.
+[SQL Data Preparation](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) shows a five-row preview while you refine a query. When you run the query with Execute Query, the following limits apply to the rows Coworker returns.
 
 | Setting | Value |
 | --- | --- |
 | Default row limit | 1,000 rows |
 | Maximum row limit | 10,000 rows |
 
-You can raise the result limit from the default to a maximum of 10,000 rows.
+If more rows match than the selected limit allows, Coworker returns rows up to that limit and flags the result as truncated. A truncated result contains only some of the matching rows. A result with exactly as many rows as the limit can still be complete.
 
-If a query returns more rows than the selected limit, Execute Query returns rows up to that limit and flags the results as truncated. Truncated results do not represent the full result set. Do not treat them as complete when you make business decisions.
-
-To work with larger result sets, filter or aggregate the data in the query, for example with `GROUP BY`. To save query results as a dataset instead, see [Generate output datasets from query results](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
+If you need the total number of matching records, ask Coworker to run a `COUNT(*)` query with the same filters. To see totals by category, aggregate the data with `GROUP BY`. To inspect individual records, narrow the query with a filter. To save query results as a dataset, see [Generate output datasets from query results](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
 
 ### Concurrency {#concurrency}
 
