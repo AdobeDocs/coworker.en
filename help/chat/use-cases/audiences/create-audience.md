@@ -60,15 +60,13 @@ Use the table to see which tasks require a different workflow and which you can 
 
 Define the membership criteria, review the estimated count, and confirm the build before you check its result.
 
-### Step 1: Describe the audience
+1. In Coworker, describe the audience you want to create. For example:
 
-Enter a request in plain language, for example:
+   > Create an audience of customers who bought a product in the Dog Food category in the last 90 days but haven't made any purchases in the last 30 days. Use email as the identity.
 
-> Create an audience of customers who bought a product in the Dog Food category in the last 90 days but have not made any purchase in the last 30 days. Identity is email.
+   Coworker identifies the relevant datasets and asks you to confirm which one you mean if a dataset name is ambiguous. It checks which columns contain data before using them in the query.
 
-Coworker identifies which datasets hold the data. If the dataset name is ambiguous, Coworker confirms it with you. Coworker reads the columns that actually contain data, not only the columns declared in the schema.
-
-If you already have SQL, paste it instead. Coworker validates it.
+   If you already have a `SELECT` statement that defines audience membership, paste it into the conversation instead. Coworker validates its syntax with Query Service.
 
 ### Step 2: Review the membership filter and estimated count
 
