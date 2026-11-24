@@ -37,17 +37,11 @@ Use SQL to define membership across datasets and calculations. For example:
 
 ### Build audiences from raw data in the data lake
 
-Use source datasets to define audiences such as the following:
-
-- Lapsed buyers derived from an imported ERP or POS transaction dataset.
-- Store visitors from an offline footfall dataset joined to a CRM extract.
+Use imported ERP or POS transactions to identify lapsed buyers, or join offline footfall data with a CRM extract to identify store visitors. Service records can help you find vehicle owners whose vehicles are due for service. Treatment dates can help you find pet owners whose pets are due for treatment within a given date range.
 
 ### Keep a recurring audience current
 
-Refresh audiences whose membership changes over time. For example:
-
-- Customers with a birthday in the next seven days, refreshed daily.
-- Loyalty members who dropped a tier this month, refreshed monthly.
+Choose a refresh schedule based on how you define membership. A daily refresh can capture customers with birthdays in the next seven days or shoppers who abandoned a cart worth more than $100 in the past 48 hours. A monthly refresh can identify loyalty members who dropped a tier that month.
 
 ## When not to use Create Audience {#not-a-fit}
 
@@ -124,26 +118,13 @@ If the build fails, Coworker relays the platform's error message exactly as retu
 
 ## Keep an audience updated {#keep-updated}
 
-After the initial build, you can optionally authorize recurring refreshes. To set up a schedule:
+After the initial build, you can ask Coworker to refresh the audience on a schedule. For example, "Refresh this audience daily at 06:00 UTC." Coworker saves the refresh statement as a Query Service template.
 
-1. Request a refresh schedule, for example, "Refresh this audience daily at 06:00 UTC."
-1. Review the cadence, such as daily, weekly, or monthly, and the run time. Schedule times are in UTC.
+Review the refresh frequency (for example, daily, weekly, or monthly) and the scheduled time in UTC. Each run consumes Data Distiller compute hours and replaces the full audience membership with the current query result. Newly qualifying members are added, and members who no longer qualify are removed.
 
-    Each scheduled run consumes Data Distiller compute hours and replaces the full audience membership with the current query result. Members who no longer qualify are removed, new qualifiers are added, and stale members don't accumulate. For an open-ended schedule, acknowledge that it runs indefinitely.
+For an open-ended schedule, acknowledge that it will run indefinitely. The recurring schedule requires separate approval from the initial build. Coworker creates the schedule after you confirm.
 
-1. Authorize the recurring schedule separately from the initial build. Coworker creates the schedule only after you confirm.
-
-Coworker assembles the refresh statement and saves it as a Query Service template.
-
-After you create the schedule, you can ask Coworker to:
-
-- List your schedules.
-- Pause a schedule.
-- Change the cadence.
-- Delete a schedule.
-- Subscribe to failure alerts.
-
-Deleting a schedule stops future scheduled refreshes; it does not delete the audience.
+You can ask Coworker to list your schedules, pause a schedule, change its frequency, delete it, or subscribe to failure alerts. Deleting a schedule stops future refreshes. The audience itself remains available.
 
 ## Troubleshoot {#troubleshoot}
 
