@@ -12,7 +12,7 @@ solution: Experience Platform,Real-Time Customer Data Platform,CX Enterprise
 
 To answer questions about your Adobe Experience Platform data, use Execute Query in Adobe CX Enterprise Coworker. Execute Query returns read-only results from Query Service and does not modify your data. The following sections describe supported SQL, execution limits, data access, and troubleshooting.
 
-For example, enter "Run this query: `SELECT COUNT(*) FROM <dataset_name>`." Replace `<dataset_name>` with your dataset name.
+For example, you can ask Coworker, "How many records are in my `web_events` dataset?". Review the SQL that Coworker generates, then ask it to run the query. Coworker returns the record count in the conversation.
 
 ## Supported statements {#read-only}
 
