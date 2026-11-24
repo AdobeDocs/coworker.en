@@ -74,26 +74,28 @@ Define the membership criteria, review the estimated count, and confirm the buil
 
    Coworker validates the SQL syntax with Query Service and uses `DISTINCT` or `GROUP BY` to return one row per identity. It applies the final filter and uses `COUNT(DISTINCT identity)` to estimate how many distinct identities qualify. This estimate does not consume Data Distiller compute hours.
 
-### Step 3: Provide the audience details
+1. Provide the audience details.
 
-Coworker asks for anything you haven't already given.
+    Coworker asks for any required details in the table below that you haven't already provided. You can also specify an existing schema.
 
-| Detail | Description |
-| --- | --- |
-| Audience name | Start with a letter or underscore. Use only letters, digits, and underscores after the first character. Audience names are unique and case-insensitive across the sandbox. |
-| Primary identity column | The root-level string column in the `SELECT` output that identifies a person, such as email, CRM ID, ECID, phone, or customer ID. For a nested source field, use its output alias. |
-| Identity namespace | Email, ECID, CRMID, Phone, or a custom namespace your organization defined. |
-| Schema (optional) | The title of an existing XDM schema to attach the audience to. If you leave it blank, the platform generates an ad-hoc schema automatically. |
+   | Detail | Description |
+   | --- | --- |
+   | Audience name | Start with a letter or underscore. Use only letters, digits, and underscores after the first character. Audience names are unique and case-insensitive across the sandbox. |
+   | Primary identity column | The root-level string column in the `SELECT` output that identifies a person, such as email, CRM ID, ECID, phone, or customer ID. For a nested source field, use its output alias. |
+   | Identity namespace | Confirm the namespace that matches your identity column, such as Email, ECID, CRMID, Phone, or a custom namespace your organization defined. |
+   | Schema (optional) | The title of an existing XDM schema to attach the audience to. If you leave it blank, the platform generates an ad-hoc schema automatically. |
 
-Coworker does not guess the identity namespace. Confirm the namespace that matches your identity column.
+1. Confirm that you want Coworker to create the audience.
 
-### Step 4: Confirm the build
+   Before you confirm, review the audience name, identity settings, membership filter, and estimated count. If the SQL narrows your criteria, Coworker explains what changed. For example, it might use a different column or approximate a value in your filter. If the change excludes people you intended to include, ask Coworker to revise the filter.
 
-If the SQL is narrower than your request, for example because Coworker substituted a column or approximated a bound, Coworker discloses the difference before you confirm.
+   Creating the audience consumes Data Distiller compute hours. Coworker starts only after you confirm. You approve any recurring refreshes separately.
 
-Review any disclosed differences along with the audience name, identity settings, membership filter, and estimated count before you approve the build. The initial build consumes Data Distiller compute hours and starts only after your explicit approval. Approval of this build does not authorize recurring refreshes. For example:
+   For example, Coworker might ask:
 
-> Create `dog_food_lapsed_90d` with an estimated count of 12,480 distinct qualifying identities? This one-time build consumes Data Distiller compute hours and typically takes 5 to 15 minutes, sometimes up to about 30 minutes. Proceed?
+   > Create `dog_food_lapsed_90d` with an estimated 12,480 distinct qualifying identities? Creating this audience consumes Data Distiller compute hours and typically takes 5 to 15 minutes, sometimes up to about 30 minutes. Proceed?
+
+   After you confirm, Coworker returns a query ID and creates the audience in the background on a dedicated Data Distiller cluster. You can stay in the conversation while Coworker checks the status or return later and ask, "What happened to my audience request?" Coworker uses the query ID to check the status. You can also submit other audiences for creation while this one runs.
 
 ### Step 5: Monitor the build
 
