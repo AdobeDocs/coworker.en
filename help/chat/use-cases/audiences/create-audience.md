@@ -93,13 +93,11 @@ Define the membership criteria, review the estimated count, and confirm the buil
 
    Coworker returns a query ID and runs the request in the background on a dedicated Data Distiller cluster. The request typically takes 5 to 15 minutes but can take up to about 30 minutes. You can check progress in the conversation, return later for an update, or submit other audience requests in parallel.
 
-### Step 6: Review the result
+1. Review the result in Coworker.
 
-If the build succeeds, Coworker reports the audience name and the ID of the dataset it created. Coworker uses that dataset ID to identify the audience.
+   If Coworker creates the audience successfully, it reports the audience name and the ID of the dataset it created. To find the audience in Adobe Experience Platform, open **[!UICONTROL Audiences]**, filter by the **[!UICONTROL Data Distiller]** origin, and look for the audience name that Coworker reported.
 
-To check the audience in the **[!UICONTROL Audiences]** UI, find it by name and filter by the origin **[!UICONTROL Data Distiller]**. Build success alone does not confirm that the audience is ready for activation or journeys.
-
-If the build fails, Coworker relays the platform's error message exactly as returned, explains what to change, and offers to retry. Examples of errors include a column that wasn't found, a duplicate audience name, or an identity column that isn't a string. Coworker doesn't silently resubmit the same failing input.
+   If the request fails, Coworker shows the original error message, explains what to change, and offers to retry. Correct the issue before retrying. For help with common errors, see [Troubleshoot](#troubleshoot).
 
 ## Keep an audience updated {#keep-updated}
 
@@ -128,7 +126,7 @@ Use this table to identify and resolve common issues with SQL audiences in Cowor
 
 ## Related information {#related-information}
 
-For related Coworker workflows, see the following guides:
+Use these guides to prepare and check the query that defines your audience:
 
-- [SQL Data Preparation in Coworker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)
-- [Execute Query in Coworker](../data-insights/sql-execution.md)
+- [SQL Data Preparation in Coworker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) shows how to write, preview, and refine your SQL.
+- [Execute Query in Coworker](../data-insights/sql-execution.md) shows how to run a read-only query and inspect the results before you create the audience.
