@@ -304,6 +304,8 @@ Use Coworker Chat to find and update deliveries, manage assets, explore the data
 **Related information**
 
 * [Get started with Adobe Campaign](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/get-started){target="_blank"} provides an overview of Adobe Campaign v8.
+* [Work with AI](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"} provides an overview of Coworker and available skills in Adobe Campaign v8.
+* [Work with AI in Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} explains how to open Coworker from Campaign Web and lists suggested prompts.
 
 ## Optimization
 

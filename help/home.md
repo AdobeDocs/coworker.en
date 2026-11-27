@@ -44,6 +44,7 @@ Coworker Chat is available now in the following applications:
 
 * Real-Time CDP
 * Adobe Journey Optimizer
+* Adobe Campaign v8
 * Customer Journey Analytics
 * Adobe Analytics
 * Adobe Target

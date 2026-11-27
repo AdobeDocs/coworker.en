@@ -21,6 +21,7 @@ The following table shows where each experience is available.
 | Real-Time CDP | Available now | Coming soon |
 | Adobe Journey Optimizer | Available now | Coming soon |
 | Adobe Journey Optimizer B2B Edition | Available now | Coming soon |
+| Adobe Campaign v8 | Available now | Available now |
 | Customer Journey Analytics | Available now | Available now |
 | Customer Journey Analytics B2B edition | Available now | Available now |
 | Content Analytics | Available now | Available now |
@@ -222,7 +223,7 @@ Skills are specialized capabilities that Coworker Chat uses automatically when t
 
 ### Connect a server {#server}
 
-Server a integration connects Coworker Chat to external tools and services, such as Adobe Journey Optimizer, Real-Time CDP, Target, and Workfront. 
+Server a integration connects Coworker Chat to external tools and services, such as Adobe Journey Optimizer, Adobe Campaign v8, Real-Time CDP, Target, and Workfront. 
 
 1. Navigate to **[!UICONTROL Customizations]** > **[!UICONTROL User]** > **[!UICONTROL Integrations]**
 
