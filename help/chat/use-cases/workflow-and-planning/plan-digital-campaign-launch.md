@@ -68,13 +68,15 @@ Before creating the email, Coworker reviews content analytics to understand what
 * Generates recommendations and sets up an experiment with two variants—variant A (rational) and variant B (emotional).
 * Configures everything in Journey Optimizer, then builds the offer landing page in Adobe Experience Manager.
 
-## Measure results with long-term memory
+## Measure campaign results {#measure-results-with-long-term-memory}
 
-A few weeks post-launch, Coworker uses long-term memory to check how the campaign is running:
+A few weeks after launch, return to the campaign conversation to review the campaign's performance.
 
-* Measures results against the same benchmark campaigns from earlier in the conversation—it never lost the thread.
-* Lets you run a complex, multi-system launch while governance and business rules stay in force.
-* Keeps human review available everywhere it's needed, and marks the task complete in Adobe Workfront.
+Provide the campaign and benchmark details needed for the analysis. Saved Memory preferences do not preserve an entire campaign workflow or automatically monitor its performance.
+
+For the distinction between saved preferences and conversation history, see [Memory in Coworker](/help/customizations/memory/what-is-memory.md#memory-vs-conversation-history).
+
+<!-- Draft review: Check the accompanying video's campaign follow-up claims against the explicit Memory scope before publication. -->
 
 ## Why Coworker matters for B2C marketing
 

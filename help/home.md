@@ -21,7 +21,7 @@ Coworker Chat and Coworker Projects share the following building blocks, except 
 * **Skills:** Use reusable playbooks in plain Markdown for common customer experience tasks.
 * **MCP connectors:** Act across Adobe and external systems through governed access, using built-in connectors or your own.
 * **Governance:** Keep control through approval gates, permissions inherited from your Adobe organization, checks before actions run, and an audit trail.
-* **Memory:** Apply preferences, decisions, and corrections across sessions, from organization rules to your personal preferences.
+* **Memory:** Explicitly save supported professional preferences and working defaults, then apply them automatically when relevant across conversations.
 * **Collaboration (Coworker Projects only):** Keep every stakeholder in one project thread, connecting reviews, approvals, and agent outputs to the work from brief to launch.
 
 ## Choose an experience

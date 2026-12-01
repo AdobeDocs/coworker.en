@@ -56,7 +56,7 @@ You might have access to various data views in Customer Journey Analytics or rep
 
 ### Decide which data views or report suites you want to use
 
-Tell Coworker the types of questions you want answered, and ask it which data views or report suites you have access to that provide that information. You can also [set your data view or report suite as a preference in memory](#add-a-data-view-or-report-suite-preference-in-memory).
+Tell Coworker the types of questions you want answered, and ask it which data views or report suites you have access to that provide that information. You can also [save a default data view in Memory](#add-a-data-view-or-report-suite-preference-in-memory).
 
 **You:**
 
@@ -90,15 +90,15 @@ Okay, I'll use the `Customer lifecycle` data view to answer future questions in 
 
 >[!ENDSHADEBOX]
 
-### Add a data view or report suite preference in Memory
+### Save a default data view {#add-a-data-view-or-report-suite-preference-in-memory}
 
-Coworker Chat contains a memory feature that allows you to provide it with access to information that spans across all chats. It's a good practice to add your preferred data views or report suites as preferences in Coworker's memory.
+Explicitly ask Coworker Chat to remember the data view you use by default. For example, ask it to remember that your default data view is `Customer lifecycle`.
 
-1. In Coworker Chat, in the left nav, select the Memory icon.
+Review Coworker's explanation of what it saved. Coworker applies the saved default when relevant in later conversations.
 
-1. On the Memory page, in the [!UICONTROL **Stored preferences**] section, specify one or more data views or report suites that you want Coworker Chat to use in your chats.
+A saved preference does not grant access to the data view or define its metrics. For supported preferences and exclusions, see [Memory in Coworker](/help/customizations/memory/what-is-memory.md).
 
-   ![Memory section in the left rail](../../assets/coworker-memory.png)
+<!-- Draft review: Confirm report suite defaults and exact management controls before adding examples or UI instructions for them. -->
 
 ## Example: Find where customers drop off
 

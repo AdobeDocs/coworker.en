@@ -1,6 +1,6 @@
 ---
-title: Coworker Memory - Personalizing AI for More Productive Workflows
-description: Learn how Coworker CX Memory helps personalize AI interactions by remembering preferences, work styles, and reporting defaults across conversations.
+title: Coworker Memory
+description: Learn about supported preferences in Coworker Memory and their use across conversations. Explore working defaults, response styles, and memory scope boundaries.
 role: User, Developer
 level: Beginner, Intermediate
 doc-type: Feature Video
@@ -9,133 +9,94 @@ last-substantial-update: 2026-09-22
 jira: KT-22451
 ---
 
-# [!DNL Coworker] Memory: personalizing AI for more productive workflows
+# Memory in Coworker
 
-[!DNL Coworker] Memory helps create more consistent, efficient, and personalized interactions by remembering the preferences, corrections, and working styles that matter most to your work.
+Use Memory in Adobe CX Enterprise Coworker to save supported professional preferences and working defaults across conversations. Explicitly ask Coworker to remember a preference so you do not need to repeat it.
 
-Instead of repeating the same instructions every time you start a new conversation, Memory allows Coworker to carry forward selected information across sessions, helping deliver faster and more relevant responses.
+Coworker applies saved preferences automatically when relevant to a later conversation. It does not automatically create memories from inferred habits or ordinary conversation.
 
->[!VIDEO](https://video.tv.adobe.com/v/3503657/?learn=on&enablevpops)
+<!-- Draft review: Confirm release availability, publication timing, time zone support, and operational limits before publication. -->
 
-## Understanding Memory
+<!-- Video review: The current transcript includes business terminology at 00:27, time zones at 01:31, reporting details at 01:43 through 02:24, and editing at 02:45. Align the video with the supported scope and verified controls before publication. -->
 
-Memory is designed to retain useful information across conversations, including:
+>[!VIDEO](https://video.tv.adobe.com/v/3503657/?quality=12&learn=on)
 
-- Preferred response formats
-- Working styles and communication preferences
-- Business terminology
-- Professional context
-- Reporting defaults and analytical preferences
-- Time zone settings
+For written guidance, see [Save a preference](#storing-preferences-in-memory).
 
-For example, if you consistently prefer concise bullet-point responses or use specific terminology for business objects, Coworker can remember those preferences and apply them automatically in future conversations.
+## Supported preferences {#understanding-memory}
 
-## Memory vs. Conversation History
+Save preferences in these four groups. Each example explicitly requests a preference for future use.
 
-Memory and conversation history serve different purposes.
+| Preference group | Supported content | Example request |
+| --- | --- | --- |
+| Role and Identity | Professional role, job title, team, or preferred name. | Remember that I am a marketing strategist. |
+| Working Context / Defaults | Default workspace, sandbox, dataset, data view, or environment. | Remember that my default sandbox is prod. |
+| Response / Interaction Style | Tone, brevity, explanation detail, or response structure. | Always give me a short overview before the detailed explanation. |
+| Output and Artifact Formatting | Preferred delivery format, such as a table, chart, or file. | Remember that I prefer results in a table. |
 
-### Conversation History
+Role and Identity covers professional context, not unrestricted personal information.
 
-Conversation history allows you to:
+## Save a preference {#storing-preferences-in-memory}
 
-- Return to previous chats
-- Review earlier discussions
-- Reference past interactions
+State the preference you want Coworker to retain, rather than assuming it will learn from a passing comment.
 
-### Memory
+1. Ask Coworker to remember a supported preference, such as your default sandbox or preferred output format.
+1. Review Coworker's explanation of what it saved, updated, removed, or left unchanged.
 
-Memory allows Coworker to:
+A request can be partially accepted when it combines supported and unsupported content.
 
-- Retain selected preferences
-- Apply saved corrections
-- Personalize future interactions
-- Improve consistency across sessions
+For example, you might request:
 
-Memory is a personalization layer, not a record of every conversation.
+```text
+Remember that my default sandbox is prod, and our business defines churn as no activity for 90 days.
+```
 
-## Memory vs. Business Context
+The sandbox default falls within the supported scope. The business definition of churn does not. Review the explanation rather than assuming Coworker saved every part of the request.
 
-Memory should not be confused with Business Context.
+## Unsupported memory content {#unsupported-memory-content}
 
-### Business Context
+An explicit request does not expand what Memory supports. The following content falls outside this release's memory scope:
 
-Business Context grounds Coworker in organizational information such as:
+| Content | Example |
+| --- | --- |
+| Business rules or logic | A business definition of churn as 90 days of inactivity. |
+| Glossary or terminology mappings | A mapping from online orders to a particular analytics metric. |
+| Reusable workflows or procedures | A standing procedure for preparing and publishing a campaign report. |
 
-- Company data
-- Policies
-- Governance frameworks
-- Connected enterprise systems
+Keep working defaults separate from business meaning. A default data view identifies where you usually work. It does not define a metric, calculation, or terminology mapping.
 
-### Memory
+## Saved preferences in conversations {#saved-preferences-in-conversations}
 
-Memory is focused on the individual user and their preferences.
+Coworker applies saved preferences when they are relevant. Not every preference affects every response.
 
-It helps personalize interactions but does not replace organizational data sources, permissions, or governance controls.
+For example, save your default data view and your preference for tables. In a later analytics conversation, Coworker can use those preferences when selecting the working context and presenting results.
 
-## Storing Preferences in Memory
+This example covers the data view default and presentation format, not a saved business calculation or metric definition.
 
-One of the easiest ways to save information is by clearly stating it during a conversation.
+<!-- Draft review: Confirm reporting examples, especially report suites, dimensions, and filters. Do not treat the existing video as confirmation of these boundaries. -->
 
-Examples include:
+## Update a preference {#managing-memory}
 
-- Professional role and responsibilities
-- Preferred communication style
-- Reporting preferences
-- Time zone information
-- Frequently used terminology
+Ask Coworker to update a saved preference when your working defaults or response needs change. For example, ask it to remember that you now prefer tables instead of charts.
 
-Using phrases such as "Remember..." allows Coworker to identify preferences that should be retained for future sessions.
+Review the explanation to understand the outcome.
 
-## Practical Example: Campaign Performance Reporting
+<!-- Draft review: Verify management controls in the target release before adding UI procedures. Confirm viewing grouped memories, deletion, disabling Memory, source conversation inspection, and whether a dedicated edit control ships. -->
 
-The video demonstrates how Memory can streamline reporting workflows using Customer Journey Analytics.
+## Memory and conversation history {#memory-vs-conversation-history}
 
-In the example:
+Use conversation history to return to a previous chat and review what happened. Use Memory to carry selected preferences into later conversations.
 
-1. A user requests a campaign performance report.
-2. Coworker identifies data sources and reporting components.
-3. The user saves preferred reporting settings to Memory.
-4. Coworker automatically applies those preferences in future analyses.
+Memory is not a record of every conversation. Saving a preference does not preserve an entire report, analysis, or campaign workflow for later execution.
 
-As a result, subsequent reports are delivered using the user's preferred dimensions, metrics, and reporting assumptions without requiring additional instructions.
+## Memory and Business Context {#memory-vs-business-context}
 
-## Managing Memory
+Use Memory for your supported preferences and working defaults. Business Context concerns shared organizational meaning rather than individual response preferences.
 
-Users remain in control of the information stored in Memory.
+Memory does not replace organizational data sources, permissions, or governance controls. Do not use it as an organizational knowledge base.
 
-Within **Customizations > Memory**, users may be able to:
+## Memory boundaries {#important-considerations}
 
-- Enable or disable Memory
-- Review stored preferences
-- Inspect individual memory entries
-- Edit saved information
-- Delete memories that are no longer useful
+Treat Memory as personalization, not as a system of record. Do not rely on it as the authoritative source for customer data, campaign performance, legal requirements, or security decisions.
 
-Available controls may vary depending on organizational settings and the Adobe experience enabled by administrators.
-
-## Important Considerations
-
-Memory is designed for personalization, not as a system of record.
-
-Do not rely on Memory as the authoritative source for:
-
-- Customer data
-- Campaign performance data
-- Legal requirements
-- Compliance decisions
-- Security decisions
-
-Memory also does not:
-
-- Grant access to Adobe products
-- Provide additional permissions
-- Override governance controls
-- Replace organizational data systems
-
-Always follow your organization's governance policies and administrator guidance.
-
-## Key Takeaways
-
-Adobe Coworker Memory helps reduce repetitive instructions and create more personalized AI experiences by carrying important preferences and corrections across conversations.
-
-By remembering how you like to work, Coworker can become increasingly helpful over time while still operating within the governance and security controls established by your organization.
+A saved default does not grant access to Adobe products or data, provide additional permissions, or override governance controls. Follow your organization's policies and administrator guidance.
