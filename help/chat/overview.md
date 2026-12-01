@@ -41,6 +41,7 @@ The following CX Enterprise applications are compatible with Coworker Chat:
 * Real-Time CDP B2C Edition
 * Adobe Journey Optimizer B2C Edition
 * Adobe Journey Optimizer B2B Edition
+* Adobe Campaign v8
 * Customer Journey Analytics
 * Customer Journey Analytics B2B edition
 * Content Analytics
