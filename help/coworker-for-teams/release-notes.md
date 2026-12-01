@@ -11,6 +11,167 @@ Coworker for teams releases operate on a continuous delivery model which allows 
 
 ## November 2026 {#nov-2026}
 
+**Release date: November 25, 2026**
+
+* Follow the assistant's step-by-step progress directly in your conversation
+* Review complete progress history while the assistant is still working
+* Open conversation previews directly on the campaign board
+* Conversations preserve your reading position when previews resize
+* Progress updates match the text sizing of your conversation
+* Upload larger brand documents without embedding them in messages
+* See upload progress and cancel files before they finish uploading
+* Choose replacement files when an upload cannot be completed
+* Continue requested file uploads without losing your conversation's place
+* Download previously uploaded files directly from conversation history
+* Preview uploaded documents and spreadsheets from your campaign board
+* Remove files from a board without deleting the stored originals
+* Add images to your brand kit and preview them full-size
+* Newly saved brand images remain visible while details refresh
+* Delete unwanted brand logos after confirming your choice
+* Where available, social image descriptions now save with your draft
+* Move email sections between layouts with clearer drop-position feedback
+* Canceled email drags restore editing controls without moving content
+* Event-specific prompt suggestions appear before trending ideas
+* Multiple-choice answers are easier to read in both themes
+* Campaign idea titles and descriptions follow your selected language
+* Sender setup suggests Reply-to details while preserving your changes
+* Get keyboard-accessible help beside sender setup fields
+* Sender setup errors explain whether saving or activation needs attention
+* Sender setup steps fit more comfortably on smaller screens
+
+**Release date: November 19, 2026**
+
+* Preview campaign templates comfortably and create campaigns from your phone
+* Pinch to zoom emails on mobile while retaining touch resizing
+* Attached filenames stay readable without overflowing narrow screens
+* Conversations follow new responses without interrupting earlier-message reading
+* Campaign progress stays visible while social content finishes generating
+* Social audience previews show loading progress until details arrive
+* Launch review shows your latest saved social post edits
+* Social workflow labels wrap cleanly beside their channel icons
+* Campaign settings and workflows use consistent, recognizable icons
+* Sample audience cleanup avoids repeated attempts and preserves unrelated changes
+* Campaign downloads use the name from your brand identity
+* Brand cards prioritize logos and recover when images cannot load
+* Image editing safely stops when its original editor closes
+* Where available, edit email image descriptions or mark images decorative
+* Where available, try social image descriptions without saving or publishing
+* Business setup fills in website suggestions even when account details arrive later
+* Business profile guidance matches whether a brand kit is available
+* Personal accounts no longer see unavailable organization-switching options
+* Help opens the current Coworker for teams documentation
+* Outdated Adobe MAX campaign suggestions have been removed
+
+**Release date: November 11, 2026**
+
+* Change a campaign's brand kit directly in Campaign Settings
+* Confirm brand changes before applying them to newly generated content
+* Review social audience details without leaving your conversation
+* Earlier social post versions stay compact until you expand them
+* Campaign previews consistently display the name from your brand identity
+* Switching organizations keeps you on the same application version
+
+**Release date: November 10, 2026**
+
+* Fine-tune suggested email subjects, preheaders, and body text before applying
+* Switch between suggestions without losing your draft changes
+* Blank suggestions cannot replace your existing email content
+* Suggested subjects and preheaders stay on a single line
+* Email body suggestions preserve line breaks and literal text
+* Email editing controls stay aligned when previews resize or reopen
+* Email action menus open without shifting or wrapping unexpectedly
+* New campaign boards introduce existing assets before highlighting incoming updates
+* Mobile conversations keep following new responses until you scroll away
+* Jump back to the latest message from earlier conversation history
+* Messages retry once when a delivery timeout prevented processing
+* Open email templates directly from table rows, or by name on mobile
+* Template tables fit the screen while keeping actions within reach
+* Template loading errors explain the problem and offer retry
+* Deleted templates show a clear notice instead of empty previews
+* Social draft previews show saved brand names and uncropped logos
+* Campaign language choices recognize saved settings and your application language
+* Business setup suggests your website from your work email
+* Locally prepared image previews can display in your browser
+
+**Release date: November 9, 2026**
+
+* Edit social posts beside your conversation with a clear Close action
+* Edit campaign-linked social drafts before your campaign launches
+* Browse post variants without changing your publishing selection
+* Finish saving social edits before switching chats or closing previews
+* Failed saves keep your edits available to retry
+* Close the social editor with Escape on smaller screens
+* Single social drafts fit more comfortably in conversations
+* Launch guidance follows your selected language more consistently
+* Mobile campaign controls stay out of the way during launch review
+* Return from campaign boards to your original page and tab
+* Campaign summaries show audiences without a redundant sample label
+
+**Release date: November 8, 2026**
+
+* Edit unlinked social drafts directly from conversations and campaign assets
+* Social editing opens beside conversations with a clear Close action
+* Social captions and hashtags save when you leave the field
+* Browse social variants without changing the one selected for publishing
+* Pending social edits finish saving before you leave the editor
+* Edit workflow-linked social drafts before your campaign is launched
+* Campaign previews retain the social variants selected for publishing
+* Social image previews fit their available space more comfortably
+* Single social drafts use a smaller preview in conversations
+* Cancel Adobe Express loading without losing your place
+* Single-platform social variants no longer show unnecessary channel tabs
+* See social follower details grouped by account and platform
+* Later social audience updates stay together in your conversation
+* Social loading previews appear only while content is being generated
+* Social loading previews stay on one row on smaller screens
+* Connect missing social accounts directly from your conversation
+* Connect eligible Instagram accounts through Facebook sign-in
+* Missing Instagram permissions explain what to allow when reconnecting
+* Return to the right conversation after connecting social accounts
+* Review social content, accounts, and schedules together before launch
+* Choose immediate launch or schedule social campaigns for later
+* Canceling schedule changes preserves your previously saved settings
+* Connected social accounts take you straight to launch review
+* Launch review opens without briefly flashing the connection setup screen
+* Launch warnings show clear reasons without repeating the same message
+* Successful campaign launches open Insights automatically
+* Open the campaign board directly from mobile conversations
+* Launch availability uses your current connection location
+* Choose dates, times, and time zones directly in conversations
+* Scheduling requests explain when a future date is required
+* Where available, stop a response and see its stopped status
+* Reopened conversations retain notices for responses that were stopped
+* Recent chats stay steady while switching between conversations
+* Opening a conversation takes you to its latest message
+* Campaign board highlights introduce new campaigns without replaying old work
+* Board highlights pause while mobile chat covers the board
+* Mobile navigation shows the section you actually selected
+* Leaving a campaign board returns you to where you started
+* The campaign ideas header fits more comfortably on phones
+* Attach files up to 12 MB to campaign conversations
+* Email previews and saved designs retain their original backgrounds
+* Email formatting controls stay aligned while scrolling and resizing
+* Continue working while suppression contact imports are processing
+* Oversized contact imports ask before uploading the first 3,000 rows
+* Refresh suppressed contacts without resubmitting an uncertain import
+* Domain setup remembers when you confirm adding DNS records
+* Download DNS records as a registrar-friendly text file
+* Sender setup prevents duplicate email addresses across domains
+* Switch organizations from your profile in standalone mode
+* Name new workspaces and rename them when plans change
+* Workspace creation shows progress and notifies you when ready
+* Find eligible organization members when adding teammates to workspaces
+* Team management displays member names instead of account identifiers
+* Workspace forms submit with Enter and show clearer empty results
+* Choose only languages supported by the application
+* Insights dates and times follow your selected language
+* Insights charts have clearer labels, tooltips, and campaign statuses
+* Usage indicators appear consistently across chat, settings, and launch review
+* Errors explain what happened and offer clearer recovery actions
+* Recover an expired session without losing your original page
+* Trial administration shows when users accepted consent
+* Skills empty states use current Coworker for teams wording
+
 **Release date: November 3, 2026**
 
 * Build campaigns without leaving your conversation to visit the board
