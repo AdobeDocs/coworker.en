@@ -9,19 +9,19 @@ product_v2:
 
 Learn about new features and updates in Adobe CX Enterprise Coworker. Review each release by date.
 
-## Release date: November 30, 2026 {#november-30-2026}
+## Upcoming global readiness release {#november-30-2026}
 
-Use Coworker in your supported language and adapt content for your target markets.
+Use Coworker in your supported language and translate content for your target markets.
 
 >[!AVAILABILITY]
 >
->This release note is a draft for the planned November 30, 2026 release. Final availability and limitations require confirmation.
+>This release note is a draft for the upcoming Global Readiness release. The publication date, final availability, and limitations require confirmation.
 
 | Feature | Description |
 | --- | --- |
-| Global readiness | Use a localized product experience, converse with Coworker Chat in supported languages, and adapt content for target languages and cultures. Language support includes English, Spanish, French, German, Italian, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Japanese, and Korean. At general availability, all Coworker customers will have access to these languages. Learn more about [global readiness](/help/global-readiness.md). |
+| Global readiness | Use a localized product experience, converse with Coworker Chat in supported languages, and translate text and rich text. The planned interface and conversation languages include English, Spanish, French, German, Italian, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Japanese, and Korean. Translation language pairs and enabled capabilities require separate confirmation. Learn more about [global readiness](/help/global-readiness.md). |
 
-<!-- Before publication: Confirm the release date, certified skills, limitations, and required customer actions. Publish the Global Readiness page and remove its draft visibility settings with this announcement. -->
+<!-- Before publication: Confirm the target date, ideally Thursday, December 3, 2026, along with customer eligibility, language pairs, certified skills, limitations, and required customer actions. Replace the upcoming release heading with the approved date. Preserve or redirect the existing section anchor when finalizing the date. Publish the Global Readiness page and remove its draft visibility settings with this announcement. -->
 
 ## Coworker release notes {#coworker-release-notes}
 
