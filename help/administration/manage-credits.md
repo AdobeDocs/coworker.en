@@ -1,6 +1,6 @@
 ---
 title: Manage Credits in Coworker
-description: Learn how to view credit usage and set monthly credit limits for users in Adobe CX Enterprise Coworker. Monitor consumption and control spending for your organization.
+description: Learn how to view credit usage, set monthly credit limits for users, and understand alerts in Adobe CX Enterprise Coworker. Monitor consumption and control spending for your organization.
 last-substantial-update: '2026-12-02T00:00:00.000Z'
 level: Beginner
 role: Admin
@@ -13,115 +13,140 @@ role_v2:
     internal-label: Admin
 ---
 <!--
-DRAFT. Source: product demo transcript (credit management, December release). The
-requirements wiki was not available, so every FLAG below needs product confirmation
-before this page is published. Remove this comment and all FLAG comments before commit.
+DRAFT. Sources: product demo transcript and the Monetization PRD (December release).
+Remove this comment and all FLAG and TODO comments before commit.
 
-OUT OF SCOPE FOR THIS PAGE (stated in the demo as January or later): credits by action,
-the new rate card, limits for user groups, and limits for autonomous agents. Do not add
-them until they ship.
+OUT OF SCOPE FOR THIS PAGE (internal, later phases, or hidden at the December release):
+rate card and tiers, credits by action, flat 25 credits per prompt, limits for user groups,
+agent limits and human-vs-agent split, request-more-credits flow, audit of limit changes,
+org-level alerts, runaway-prompt cap, per-user own-usage view. Do not add them until they ship.
 -->
 # Manage credits in Coworker {#manage-credits}
 
 Use credit management in Adobe CX Enterprise Coworker to see how many credits your organization and each user spend, and to set monthly credit limits for users. Credit limits help you keep Coworker usage within your license.
 
-<!-- FLAG: Confirm whether credit management is rolling out progressively like Access control and Audit. If so, add the standard [!NOTE] about not seeing the feature yet. -->
+>[!NOTE]
+>
+>Credit management is rolling out gradually. If you don't see **[!UICONTROL Credits]** in **[!UICONTROL Admin settings]**, your organization doesn't have it yet.
+
+<!-- FLAG: PRD says the Credits page is shown only to allowlisted orgs (feature flag). Confirm the customer-facing wording of this note. -->
 
 ## Before you begin {#before-you-begin}
 
-You must be a Coworker administrator to view credit usage or set credit limits.
+You must be a Coworker administrator to view credit usage or set credit limits. You don't need an Adobe Experience Platform license to use credit management.
 
 * Your organization must have a Coworker license that includes credits.
 * You must be a **[!UICONTROL System Admin]** for your organization or a **[!UICONTROL Product Admin]** of [!DNL Adobe Experience Platform] in [!DNL Adobe Admin Console]. For details, see [Access control for Coworker](./access-control.md#add-coworker-admins).
 
-<!-- FLAG: Confirm the required administrator role. Role text is copied from Access control and is not confirmed for credit management. -->
+Users who aren't administrators don't see **[!UICONTROL Admin settings]**.
 
 ## How credit management works {#how-credits-work}
 
 Each organization has a total number of license credits for its contract period. Coworker uses credits as people use it. Credit management gives administrators the following controls:
 
-* **Visibility:** See the total, used, and remaining credits for your organization, usage over time, and usage for each user.
+* **Visibility:** See the licensed, consumed, and available credits for your organization, usage over time, and usage for each user.
 * **Limits:** Set a monthly credit limit for each user.
-* **Alerts:** Administrators and users receive notifications as usage approaches a limit.
-* **Enforcement:** When a user reaches a limit, Coworker stops processing that user's requests until the limit resets.
+* **Alerts:** Users and administrators receive notifications as usage approaches a limit.
+* **Enforcement:** When a user reaches a limit, Coworker blocks new prompts from that user until the limit resets or you raise it.
 
-Credit limits apply to individual users. Limits for user groups aren't available yet.
+Limits are off by default. Until you set a limit, nothing changes for your users. Credit limits apply to individual users. Limits for user groups aren't available yet.
 
 ## Open credit management {#open-credit-management}
 
 1. Open the Coworker experience. For instructions, see [Sign in to Coworker](/help/chat/ui-guide.md#sign-in).
 1. Open the profile menu and select **[!UICONTROL Admin settings]**.
-1. Select **[!UICONTROL Credit management]**.
+1. Select **[!UICONTROL Credits]**.
 
-   <!-- TODO: Add screenshot of Admin settings with the credit management card highlighted. -->
+   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
 
-<!-- FLAG: Confirm the exact card and page name ("Credit management"), and whether the page has separate tabs for usage and limits. -->
+<!-- FLAG: The PRD uses "Admin Settings > Credits > Credit usage". The demo used "Credit management". Confirm the card, page, and tab names. -->
 
 ## View credit usage {#view-credit-usage}
 
-Use the usage view to monitor consumption for your organization and for each user.
+Use the usage view to monitor consumption for your organization and for each user. Usage data refreshes within four hours, so recent activity might not appear yet.
 
 1. Open credit management. For instructions, see [Open credit management](#open-credit-management).
 1. Review the organization summary, which shows:
 
-   * **Total license credits:** The credits included in your license.
-   * **Contract period:** The dates that the license credits cover.
-   * **Credits used:** The credits your organization has used.
-   * **Remaining credits:** The credits that are still available.
+   * **[!UICONTROL Licensed]:** The credits included in your contract.
+   * **[!UICONTROL Consumed]:** The Coworker credits your organization has used.
+   * **[!UICONTROL Available]:** The credits that remain (licensed minus consumed).
+   * **[!UICONTROL Usage %]:** The share of licensed credits that you have used.
+   * **Contract period:** The start and end dates of your contract.
 
-   <!-- FLAG: Confirm the exact labels for these four values. -->
+   Consumed credits reset on the anniversary of your license start date. Unused credits don't carry over.
 
-1. Review credit usage over time. You can view daily usage, monthly usage, and cumulative usage by month.
+   <!-- FLAG: Confirm exact UI labels (PRD: Licensed, Consumed, Available, Usage %, contract start/end). Demo used "total license credits", "credits used", "remaining credits". -->
 
-   <!-- FLAG: The demo org had no data, so the charts weren't shown. Confirm chart names and the default view. -->
+1. Review credit usage over time. Switch between monthly and cumulative views, and choose a period of 3, 6, or 12 months, or a custom range. The cumulative view shows a licensed credits line, so you can see whether you're on track for your contract.
 
-1. Review the table of users to see how many credits each user has spent.
+   <!-- FLAG: PRD V4 is marked Done and describes the monthly/cumulative toggle and periods. Confirm default view. The demo also mentioned daily usage. -->
 
-   <!-- FLAG: Confirm table columns, and whether the table includes technical accounts (service accounts). -->
+1. Review the table of users to see how many credits each user has used this month, their limit, and the percentage of their limit used. You can search, sort, and filter the table, and export it as a CSV file. The table shows when the data was last updated.
+
+   <!-- FLAG: PRD V1 lists columns user, credits this month, limit, % of limit. Confirm final columns and filters (PRD says filter by group, status, date, but groups aren't in the December release). -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
+>[!NOTE]
+>
+>The credits shown in Coworker count only Coworker credits. The AI credits total in [!DNL Adobe Experience Platform] license usage also includes credits from other agents, such as those in [!DNL Adobe Experience Manager]. The two numbers differ for that reason.
+
 ## Set monthly credit limits {#set-credit-limits}
 
-Set a monthly credit limit to control how many credits each user can spend. You can set limits for one user, a selection of users, or everyone listed.
+Set a monthly credit limit to control how many credits each user can spend. You can set limits for one user, a selection of users, or everyone listed. Limits reset at the start of each calendar month (UTC), independent of your contract period.
 
 1. Open credit management. For instructions, see [Open credit management](#open-credit-management).
 1. Open the list of users.
 
-   The list includes users and technical (service) accounts.
+   The list includes users and technical (service) accounts that have access to Coworker. Users who are blocked from Coworker aren't eligible and don't receive credits.
 
-   <!-- FLAG: Confirm the name of the control or tab for limits, and the entity types listed. -->
+   <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
 
 1. Select one or more users. If your organization has many users, use search or filters to find them.
 1. Select **[!UICONTROL Set limit]**, and then choose one of the following options:
 
-   * **[!UICONTROL Suggested limit]:** Coworker calculates a monthly limit for each user. The calculation divides your remaining credits by the number of months left in your contract, and then by the total number of users.
-   * **[!UICONTROL Custom limit]:** Enter the number of credits that the selected users can spend each month. For example, enter 100 to limit 50 selected users to 100 credits per month each.
-   * **[!UICONTROL No limit]:** Allow the selected users to spend credits without a monthly limit. Use this option for users who need to explore what Coworker can do.
+   * **[!UICONTROL Suggested limit]:** Coworker calculates a monthly limit for each user. For details, see [How the suggested limit is calculated](#suggested-limit).
+   * **[!UICONTROL Custom limit]:** Enter the number of credits that the selected users can spend each month. For example, enter 100 to limit 50 selected users to 100 credits per month each. Enter 0 to let a user open Coworker but block them from submitting prompts.
+   * **[!UICONTROL No limit]:** Exempt the selected users from the limit. Their usage is still tracked. Use this option for users who need to explore what Coworker can do, such as executives or administrators.
 
-   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels before publishing. -->
+   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. Review the summary of your selection.
 1. Select **[!UICONTROL Apply]**.
 
-   The users list shows the monthly limit for each selected user.
+   The users list shows the monthly limit for each selected user. New users get the default limit from their first use, if you set one.
 
    <!-- TODO: Add screenshot of the limit options and review summary. -->
 
+### How the suggested limit is calculated {#suggested-limit}
+
+The suggested limit divides the credits you have available each month by the number of eligible users, and rounds the result to the nearest 100 credits. Available credits each month are your remaining credits for the current contract period divided by the months left in the contract. Eligible users are users who have access to Coworker and aren't exempt. Coworker recalculates the suggestion when your contract renews.
+
+<!-- FLAG: PRD: (Licensed - Consumed) / months left / eligible users, rounded to ~100. Confirm the UI shows the inputs and the result, and confirm the 1x to 10x multiplier if it ships in December. -->
+
 ## Understand alerts and limits {#alerts-and-enforcement}
 
-Coworker notifies administrators and users as usage approaches a monthly limit, and it enforces the limit when a user reaches it.
+Coworker notifies users and administrators as usage approaches a monthly limit, and it enforces the limit when a user reaches it. Alerts start only after you set a limit.
 
-| Usage | What happens |
-| --- | --- |
-| 80% or 90% of the limit | Administrators receive a notification that users are approaching their limits. Users see an alert in Coworker. |
-| 100% of the limit | The user's capacity is exhausted. Coworker shows a message in chat that the limit is reached and when it resets. |
+| Usage | What users see | What administrators receive |
+| --- | --- | --- |
+| 80% or 90% of the limit | A warning above the prompt bar and a notification, once per threshold each month. | When the first user in your organization reaches 80%, administrators receive one immediate notification. Later users appear in a weekly summary. |
+| 100% of the limit | New prompts are blocked. The prompt bar is disabled, and a message shows who to contact. | The weekly summary includes users who reached their limit. |
 
-<!-- FLAG: Confirm the thresholds for administrator notifications (80% shown in the demo) and for user alerts (80% and 90% shown), how administrators receive notifications (in product, email, or both), and when limits reset (the transcript is unclear: "reset on the next [cycle?]"). -->
+Keep the following in mind:
 
-To let a user continue after they reach a limit, [raise or remove their monthly limit](#set-credit-limits).
+* A prompt that has already started always finishes, even if it takes the user past the limit. Coworker checks the limit before each prompt starts.
+* A block can take effect up to 20 minutes after a user crosses their limit.
+* The weekly summary is sent on Monday at 09:00 UTC. It shows the number of users at 80% or more of their limit and the number at 100%, with no individual names. You can't change the day or time.
+* Notifications go to the channels each person selected in their notification preferences. Users and administrators don't receive a dedicated email.
+* Alerts at the organization level, for example when your whole organization reaches 80% of its licensed credits, aren't available yet.
 
-<!-- FLAG: Confirm that raising or removing the limit takes effect immediately and restores access. -->
+<!-- FLAG: PRD A4 and E1. Confirm the blocked-user message text (PRD: under review), and that the Monday 09:00 UTC default is customer-facing. -->
+
+When a user is blocked, they can open a dialog that lists your organization's administrators with their names and email addresses. To let the user continue, [raise or remove their monthly limit](#set-credit-limits).
+
+<!-- FLAG: Confirm that raising or removing the limit takes effect immediately (PRD notes up to 20 minutes of lead time for enforcement). -->
 
 ## More help on this topic {#more-help}
 
