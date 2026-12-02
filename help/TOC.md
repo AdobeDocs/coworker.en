@@ -15,6 +15,7 @@ auto-video-transcripts: true
 - Administration {#administration}
   - [Access control for Coworker](./administration/access-control.md)
   - [Audit Coworker events](./administration/audit.md)
+  - {hide-from-toc} [Manage Coworker credits](./administration/manage-credits.md)
 - Coworker Chat {#chat}
   - [About Coworker Chat](./chat/overview.md)
   - [Get started using Coworker Chat](./chat/ui-guide.md)
