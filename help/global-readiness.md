@@ -117,11 +117,9 @@ Use a language from the supported language list when you interact with Coworker 
 
 ## Content translation {#content-translation}
 
-Use Content Localization to translate text and rich text, including copy you provide in a conversation. Specify the target languages and review the translations before using them.
+Use Content Localization to translate text and rich text into one or more languages by asking in everyday language. Your translations can reflect your brand's voice, tone, and approved terminology. Each translation includes a quality score to help you review it. Translations are not final until you accept them.
 
 You can request several target languages in one conversation. Coworker checks the language pairs and asks for clarification when a target language has several variants.
-
-<!-- Release scope review: This workflow follows the client KT guide. Confirm which capabilities ship in the target release. Engineering still marks quality review as unfinished and parts of profile management and posttranslation interaction as later scope. -->
 
 ### Localization Profiles {#localization-profiles}
 
@@ -131,13 +129,59 @@ Choose whether to apply a profile or translate without one. A profile is optiona
 
 The glossary must contain the source and target languages for its terms to apply. Locale variants also matter. A glossary entry for general French does not establish coverage for French for France.
 
-<!-- Profile review: Confirm profile setup, guideline management, glossary import, and exact locale matching in this release before adding management procedures. The KT specifies PDF style guides and XML glossaries, with glossary imports replacing the complete glossary. Verify formats, limits, permissions, and replacement behavior before documenting those procedures. -->
+You do not need additional permissions to manage profiles.
+
+### Set up a profile {#set-up-localization-profile}
+
+Ask Coworker to create a [!UICONTROL Localization Profile] or add guidelines to an existing profile.
+
+1. Attach a PDF style guide and specify its language.
+
+   Provide one style guide per language. You can also refer to a style guide you uploaded previously.
+
+1. Specify an existing profile, or review the suggested name for a new profile.
+
+1. Confirm the profile name and setup when Coworker asks.
+
+   Coworker processes the style guide and activates the resulting **[!UICONTROL Style Guidelines]**. You can continue working and ask for the import status.
+
+1. Attach a glossary when prompted, or skip it and add one later.
+
+You can also start a profile with only a glossary. Uploading another style guide for a language replaces that language's guidelines after you confirm.
+
+### Import a glossary {#import-glossary}
+
+Prepare one complete glossary with every source language, target language, and locale variant you need. Use a TBX or [!DNL MultiTerm] export saved with the `.xml` extension, up to 100 MB. Rename a `.tbx` file to `.xml` before attaching it.
+
+>[!IMPORTANT]
+>
+>Each import replaces the profile's entire glossary rather than adding terms. Merge separate glossaries into one complete file before importing.
+
+1. Attach the glossary in your conversation and specify the **[!UICONTROL Localization Profile]** to update.
+
+1. Review the current glossary and its languages when Coworker identifies what the import will replace.
+
+1. Review the **[!UICONTROL Review the Terminology import]** form and correct any fields as needed.
+
+1. Select **[!UICONTROL Approve and import]** to start the import.
+
+   Your current glossary remains in use until the replacement is ready. You can continue working and ask for the import status.
+
+1. Review Coworker's confirmation of the imported languages, concept and term counts, and replaced glossary.
+
+### Update style guidelines {#update-style-guidelines}
+
+Ask Coworker to show or update a profile's [!UICONTROL Style Guidelines] for a specific language.
+
+- Add a rule by describing it and specifying the profile and language.
+- Adjust the tone by describing the change, then confirm the proposed rule.
+- Clear a category by naming it and confirming the change.
 
 ### Translate content {#translate-content}
 
-Provide your source text and target languages, then choose how to translate and review the result.
+Provide your source content and target languages, then choose how to translate and review the result.
 
-1. Share the text you want to translate and specify your target languages.
+1. Share the content you want to translate and specify your target languages.
 
    For example, ask Coworker to translate launch email copy into French for France and German for Germany.
 
@@ -155,8 +199,6 @@ Provide your source text and target languages, then choose how to translate and 
 
 1. Select **[!UICONTROL Accept]** to use the translation, or **[!UICONTROL Re-translate]** to request another version.
 
-Accepting a translation does not publish it. Continue authoring and publishing through the application that owns your content.
-
 <!-- Workflow review: Verify Translation Quality Score, Accept, and Re-translate labels and behavior in the release environment. Capture a translation result and review controls after confirmation. Do not treat a successful demonstration as proof of availability for every customer or integration. -->
 
 ## Language availability {#language-availability}
@@ -167,13 +209,9 @@ For information about access to Coworker, see [Enable Coworker Chat](/help/home.
 
 ## Known limitations {#known-limitations}
 
-Content Localization covers translation rather than the entire content lifecycle. Keep these boundaries in mind:
+Keep the following limitations in mind when translating content:
 
-- Translate text and rich text, not images, videos, or other assets.
-- Provide source text rather than requesting translation of an entire document.
-- Create and edit source content, then publish accepted translations through the application that owns your content.
-- Use translation quality scores for results produced by Content Localization, not translations created elsewhere.
-
-Content Localization does not include transcreation, or creative adaptation of a message for a market.
+- Translation of images and videos is not supported.
+- Translation quality scores are available only for translations generated by Content Localization, not translations created elsewhere.
 
 <!-- Complete before publication: Confirm release-specific content boundaries, application integrations, content that remains English, deferred skills, and workarounds. Unsupported conversation language behavior remains unverified. -->
