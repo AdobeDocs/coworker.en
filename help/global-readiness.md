@@ -13,10 +13,9 @@ Use Adobe CX Enterprise Coworker in your supported language to interact with Cow
 
 >[!AVAILABILITY]
 >
->This draft describes capabilities planned for the upcoming Global Readiness release. Publication timing and final scope require confirmation.
+>This draft describes capabilities planned for the December 7, 2026 Global Readiness release. Final scope requires confirmation.
 
-<!-- Draft: Keep hidden from navigation and search until technical approval and the publication date are confirmed. -->
-<!-- Publication review: The target is this week, ideally Thursday, December 3, 2026. Confirm the date before publication. -->
+<!-- Draft: Keep hidden from navigation and search until technical approval and coordinated publication on December 7, 2026. -->
 
 ## Global readiness capabilities {#global-readiness-capabilities}
 

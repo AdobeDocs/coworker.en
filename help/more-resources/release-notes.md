@@ -15,7 +15,7 @@ Use Coworker in your supported language and translate content for your target ma
 
 >[!AVAILABILITY]
 >
->This release note is a draft for the upcoming Global Readiness release. The publication date, final availability, and limitations require confirmation.
+>This release note is a draft for the December 7, 2026 Global Readiness release. Final availability and limitations require confirmation.
 
 | Feature | Description |
 | --- | --- |
