@@ -9,7 +9,7 @@ product_v2:
 
 Learn about new features and updates in Adobe CX Enterprise Coworker. Review each release by date.
 
-## Upcoming global readiness release {#november-30-2026}
+## December 7, 2026 {#december-7-2026}
 
 Use Coworker in your supported language and translate content for your target markets.
 
@@ -21,7 +21,7 @@ Use Coworker in your supported language and translate content for your target ma
 | --- | --- |
 | Global readiness | Use a localized product experience, converse with Coworker Chat in supported languages, and translate text and rich text. The planned interface and conversation languages include English, Spanish, French, German, Italian, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Japanese, and Korean. Translation language pairs and enabled capabilities require separate confirmation. Learn more about [global readiness](/help/global-readiness.md). |
 
-<!-- Before publication: Confirm the target date, ideally Thursday, December 3, 2026, along with customer eligibility, language pairs, certified skills, limitations, and required customer actions. Replace the upcoming release heading with the approved date. Preserve or redirect the existing section anchor when finalizing the date. Publish the Global Readiness page and remove its draft visibility settings with this announcement. -->
+<!-- Before publication: Confirm customer eligibility, language pairs, certified skills, limitations, and required customer actions for the December 7, 2026 release. Publish the Global Readiness page and remove its draft visibility settings with this announcement. -->
 
 ## Coworker release notes {#coworker-release-notes}
 
