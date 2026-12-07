@@ -56,7 +56,7 @@ You might have access to various data views in Customer Journey Analytics or rep
 
 ### Decide which data views or report suites you want to use
 
-Tell Coworker the types of questions you want answered, and ask it which data views or report suites you have access to that provide that information. You can also [set your data view or report suite as a preference in memory](#add-a-data-view-or-report-suite-preference-in-memory).
+Tell Coworker the types of questions you want answered, and ask it which data views or report suites you have access to that provide that information. You can also [save reporting defaults in Memory](#add-a-data-view-or-report-suite-preference-in-memory).
 
 **You:**
 
@@ -90,15 +90,15 @@ Okay, I'll use the `Customer lifecycle` data view to answer future questions in 
 
 >[!ENDSHADEBOX]
 
-### Add a data view or report suite preference in Memory
+### Save reporting defaults {#add-a-data-view-or-report-suite-preference-in-memory}
 
-Coworker Chat contains a memory feature that allows you to provide it with access to information that spans across all chats. It's a good practice to add your preferred data views or report suites as preferences in Coworker's memory.
+Explicitly ask Coworker Chat to remember your default data view or report suite. For example, ask it to remember that your default data view is `Customer lifecycle`.
 
-1. In Coworker Chat, in the left nav, select the Memory icon.
+You can also request preferences for datasets, dimensions, and filters. Coworker evaluates whether each requested preference is valid.
 
-1. On the Memory page, in the [!UICONTROL **Stored preferences**] section, specify one or more data views or report suites that you want Coworker Chat to use in your chats.
+Review the confirmation card or notification in chat when Coworker saves the preference. Coworker applies the saved default when relevant in later conversations.
 
-   ![Memory section in the left rail](../../assets/coworker-memory.png)
+A saved preference does not grant data access or define metrics. For supported preferences and exclusions, see [Memory in Coworker](/help/customizations/memory/what-is-memory.md).
 
 ## Example: Find where customers drop off
 

@@ -260,10 +260,12 @@ A plugin bundles skills and servers so that you can install and manage them toge
 
 ### Manage memory
 
-Memory lets Coworker Chat remember your preferences across conversations, so responses stay relevant over time. Use the **[!UICONTROL Memory]** tab to control what it keeps.
+Explicitly ask Coworker Chat to remember supported professional preferences and working defaults. Coworker applies saved preferences automatically when relevant in later conversations.
 
-1. Click **[!UICONTROL Memory]** on the Customizations page.
-1. Turn on **[!UICONTROL Enable memory]**. Turn it off to stop Coworker Chat from remembering across sessions.
-1. Under **[!UICONTROL Stored preferences]**, review what Coworker Chat saved. You can edit, delete, or inspect each entry, and filter entries by category.
-1. Use **[!UICONTROL Saved memories history]** to see a timeline of changes to your memories.
+Go to **[!UICONTROL Customizations]** > **[!UICONTROL Memory]** to view saved memories, delete them, or disable Memory at the user level.
 
+To edit a preference, ask Coworker Chat to update it in chat.
+
+For supported examples and scope boundaries, see [Memory in Coworker](/help/customizations/memory/what-is-memory.md).
+
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->

@@ -11,14 +11,11 @@ role:
   - Leader
 level: Beginner
 doc-type: Tutorial
-duration: 262
 jira: UGP-22688
 ---
 # Plan a digital campaign launch with [!DNL Coworker]
 
-Planning a digital launch for a new property usually means pulling in analytics, audience, creative, and web teams work that can take weeks. In this video, learn how Adobe Enterprise Coworker plans the digital launch for a new property in Miami from a single conversation. Coworker understands the goal and history from the first message, blends first-party Experience Platform data with live market intelligence from SEMrush, and then builds the audience, customer journey, content experiment, and landing page—while governance, consent, and business rules stay in force with human review where it's needed.
-
->[!VIDEO](https://video.tv.adobe.com/v/3503873?learn=on)
+Planning a digital launch for a new property usually means coordinating analytics, audience, creative, and web teams. Learn how Adobe CX Enterprise Coworker plans a digital launch for a new property in Miami from one conversation. Combine Experience Platform data with market intelligence from [!DNL SEMrush] to build audiences, journeys, content experiments, and landing pages. Keep governance, consent, business rules, and human review in place throughout the launch.
 
 ## Prioritize your day and articulate a goal
 
@@ -68,13 +65,13 @@ Before creating the email, Coworker reviews content analytics to understand what
 * Generates recommendations and sets up an experiment with two variants—variant A (rational) and variant B (emotional).
 * Configures everything in Journey Optimizer, then builds the offer landing page in Adobe Experience Manager.
 
-## Measure results with long-term memory
+## Measure campaign results {#measure-results-with-long-term-memory}
 
-A few weeks post-launch, Coworker uses long-term memory to check how the campaign is running:
+A few weeks after launch, return to the campaign conversation to review the campaign's performance.
 
-* Measures results against the same benchmark campaigns from earlier in the conversation—it never lost the thread.
-* Lets you run a complex, multi-system launch while governance and business rules stay in force.
-* Keeps human review available everywhere it's needed, and marks the task complete in Adobe Workfront.
+Provide the campaign and benchmark details needed for the analysis. Saved Memory preferences do not preserve an entire campaign workflow or automatically monitor its performance.
+
+For the distinction between saved preferences and conversation history, see [Memory in Coworker](/help/customizations/memory/what-is-memory.md#memory-vs-conversation-history).
 
 ## Why Coworker matters for B2C marketing
 
