@@ -6,6 +6,7 @@ description: Learn about AI tools in CX Enterprise. Improve your product knowled
 solution: Coworker
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
+dummy: true
 ---
 
 # CX Enterprise Coworker {#content}
