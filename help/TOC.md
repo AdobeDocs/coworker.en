@@ -3,10 +3,9 @@ audience: user
 user-guide-title: CX Enterprise Coworker
 user-guide-description: Learn about Adobe CX Enterprise Coworker, an AI-powered teammate that automates customer experience and marketing workflows across your organization.
 description: Learn about AI tools in CX Enterprise. Improve your product knowledge and gain operational insights using AI in CX Enterprise.
-solution: Coworker
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
-dummy: true
+autotag-review: '2026-12-07T23:10:33.149Z'
 ---
 
 # CX Enterprise Coworker {#content}
@@ -58,6 +57,7 @@ dummy: true
       - [Assess platform health and build audiences](./chat/use-cases/audiences/create-audience-from-natural-language.md)
       - [From idea to activation-ready audience](./chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker.md)
       - [Why did my audience spike/drop?](./chat/use-cases/audiences/why-your-audience-size-changed.md)
+      - [Build and validate Adobe Campaign v8 audiences](./chat/use-cases/audiences/build-and-validate-adobe-campaign-v8-audiences-technical-video.md)
     - Journeys {#journeys}
       - [Create a journey using natural language](./chat/use-cases/journeys/create-journey-from-natural-language.md)
       - [Create a journey from an image](./chat/use-cases/journeys/create-journey-from-image.md)
