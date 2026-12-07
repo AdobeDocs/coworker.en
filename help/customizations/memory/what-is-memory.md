@@ -37,18 +37,6 @@ State the preference you want Coworker to retain, rather than assuming it will l
 
 Coworker evaluates whether a requested preference is valid before saving it.
 
-## Unsupported memory content {#unsupported-memory-content}
-
-An explicit request does not expand what Memory supports. The following content falls outside this release's memory scope:
-
-| Content | Example |
-| --- | --- |
-| Business rules or logic | A business definition of churn as 90 days of inactivity. |
-| Glossary or terminology mappings | A mapping from online orders to a particular analytics metric. |
-| Reusable workflows or procedures | A standing procedure for preparing and publishing a campaign report. |
-
-Keep working defaults separate from business meaning. A default data view identifies where you usually work. It does not define a metric, calculation, or terminology mapping.
-
 ## Saved preferences in conversations {#saved-preferences-in-conversations}
 
 Coworker applies saved preferences when they are relevant. Not every preference affects every response.
