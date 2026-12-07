@@ -56,7 +56,7 @@ You might have access to various data views in Customer Journey Analytics or rep
 
 ### Decide which data views or report suites you want to use
 
-Tell Coworker the types of questions you want answered, and ask it which data views or report suites you have access to that provide that information. You can also [save a default data view in Memory](#add-a-data-view-or-report-suite-preference-in-memory).
+Tell Coworker the types of questions you want answered, and ask it which data views or report suites you have access to that provide that information. You can also [save reporting defaults in Memory](#add-a-data-view-or-report-suite-preference-in-memory).
 
 **You:**
 
@@ -90,15 +90,15 @@ Okay, I'll use the `Customer lifecycle` data view to answer future questions in 
 
 >[!ENDSHADEBOX]
 
-### Save a default data view {#add-a-data-view-or-report-suite-preference-in-memory}
+### Save reporting defaults {#add-a-data-view-or-report-suite-preference-in-memory}
 
-Explicitly ask Coworker Chat to remember the data view you use by default. For example, ask it to remember that your default data view is `Customer lifecycle`.
+Explicitly ask Coworker Chat to remember your default data view or report suite. For example, ask it to remember that your default data view is `Customer lifecycle`.
 
-Review Coworker's explanation of what it saved. Coworker applies the saved default when relevant in later conversations.
+You can also request preferences for datasets, dimensions, and filters. Coworker evaluates whether each requested preference is valid.
 
-A saved preference does not grant access to the data view or define its metrics. For supported preferences and exclusions, see [Memory in Coworker](/help/customizations/memory/what-is-memory.md).
+Review the confirmation card or notification in chat when Coworker saves the preference. Coworker applies the saved default when relevant in later conversations.
 
-<!-- Draft review: Confirm report suite defaults and exact management controls before adding examples or UI instructions for them. -->
+A saved preference does not grant data access or define metrics. For supported preferences and exclusions, see [Memory in Coworker](/help/customizations/memory/what-is-memory.md).
 
 ## Example: Find where customers drop off
 

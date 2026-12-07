@@ -15,9 +15,9 @@ Use Memory in Adobe CX Enterprise Coworker to save supported professional prefer
 
 Coworker applies saved preferences automatically when relevant to a later conversation. It does not automatically create memories from inferred habits or ordinary conversation.
 
-<!-- Draft review: Confirm release availability, publication timing, time zone support, and operational limits before publication. -->
+<!-- Publication review: Target release is December 16, 2026, for all Coworker customers. Coordinate publication with the release. Capacity limits remain unconfirmed. -->
 
-<!-- Video review: The current transcript includes business terminology at 00:27, time zones at 01:31, reporting details at 01:43 through 02:24, and editing at 02:45. Align the video with the supported scope and verified controls before publication. -->
+<!-- Video review: Check business terminology at 00:27, reporting details at 01:43 through 02:24, and editing at 02:45. Reporting preferences and time zone defaults are supported. Align terminology claims with scope exclusions and editing instructions with updates through chat. -->
 
 >[!VIDEO](https://video.tv.adobe.com/v/3503657/?quality=12&learn=on)
 
@@ -30,7 +30,7 @@ Save preferences in these four groups. Each example explicitly requests a prefer
 | Preference group | Supported content | Example request |
 | --- | --- | --- |
 | Role and Identity | Professional role, job title, team, or preferred name. | Remember that I am a marketing strategist. |
-| Working Context / Defaults | Default workspace, sandbox, dataset, data view, or environment. | Remember that my default sandbox is prod. |
+| Working Context / Defaults | Default workspace, sandbox, dataset, data view, report suite, environment, or time zone, plus reporting preferences. | Remember that my default time zone is America/Denver. |
 | Response / Interaction Style | Tone, brevity, explanation detail, or response structure. | Always give me a short overview before the detailed explanation. |
 | Output and Artifact Formatting | Preferred delivery format, such as a table, chart, or file. | Remember that I prefer results in a table. |
 
@@ -41,17 +41,11 @@ Role and Identity covers professional context, not unrestricted personal informa
 State the preference you want Coworker to retain, rather than assuming it will learn from a passing comment.
 
 1. Ask Coworker to remember a supported preference, such as your default sandbox or preferred output format.
-1. Review Coworker's explanation of what it saved, updated, removed, or left unchanged.
+1. Review the confirmation card or notification in chat when Coworker saves, updates, or removes a memory.
 
-A request can be partially accepted when it combines supported and unsupported content.
+Memory requests do not support partial acceptance. Keep each request focused on a supported preference.
 
-For example, you might request:
-
-```text
-Remember that my default sandbox is prod, and our business defines churn as no activity for 90 days.
-```
-
-The sandbox default falls within the supported scope. The business definition of churn does not. Review the explanation rather than assuming Coworker saved every part of the request.
+Coworker evaluates whether a requested preference is valid before saving it.
 
 ## Unsupported memory content {#unsupported-memory-content}
 
@@ -73,15 +67,17 @@ For example, save your default data view and your preference for tables. In a la
 
 This example covers the data view default and presentation format, not a saved business calculation or metric definition.
 
-<!-- Draft review: Confirm reporting examples, especially report suites, dimensions, and filters. Do not treat the existing video as confirmation of these boundaries. -->
+You can also request reporting preferences for datasets, report suites, dimensions, and filters. Coworker evaluates whether each requested preference is valid. These preferences do not expand Memory's scope to business rules or terminology mappings.
 
-## Update a preference {#managing-memory}
+## Manage your memories {#managing-memory}
 
-Ask Coworker to update a saved preference when your working defaults or response needs change. For example, ask it to remember that you now prefer tables instead of charts.
+Manage memories at the user level. You can view saved memories, delete them, or disable Memory.
 
-Review the explanation to understand the outcome.
+To edit a saved preference, ask Coworker to update it in chat. For example, ask it to remember that you now prefer tables instead of charts.
 
-<!-- Draft review: Verify management controls in the target release before adding UI procedures. Confirm viewing grouped memories, deletion, disabling Memory, source conversation inspection, and whether a dedicated edit control ships. -->
+Review the confirmation card or notification in chat when Coworker updates or removes a memory.
+
+<!-- Draft review: Verify exact UI labels and navigation before adding management procedures. Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->
 
 ## Memory and conversation history {#memory-vs-conversation-history}
 
@@ -98,5 +94,7 @@ Memory does not replace organizational data sources, permissions, or governance 
 ## Memory boundaries {#important-considerations}
 
 Treat Memory as personalization, not as a system of record. Do not rely on it as the authoritative source for customer data, campaign performance, legal requirements, or security decisions.
+
+Saved memories do not expire by default.
 
 A saved default does not grant access to Adobe products or data, provide additional permissions, or override governance controls. Follow your organization's policies and administrator guidance.

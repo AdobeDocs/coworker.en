@@ -262,6 +262,8 @@ A plugin bundles skills and servers so that you can install and manage them toge
 
 Explicitly ask Coworker Chat to remember supported professional preferences and working defaults. Coworker applies saved preferences automatically when relevant in later conversations.
 
+You can view saved memories, delete them, or disable Memory at the user level. To edit a preference, ask Coworker Chat to update it in chat.
+
 For supported examples and scope boundaries, see [Memory in Coworker](/help/customizations/memory/what-is-memory.md).
 
-<!-- Draft review: Verify the target release's management controls before restoring UI procedures. Confirm viewing, deletion, disabling Memory, and source conversation inspection. Dedicated editing, category filters, and saved history controls remain unverified. -->
+<!-- Draft review: Verify exact UI labels and navigation before adding management procedures. Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->

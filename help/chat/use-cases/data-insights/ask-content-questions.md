@@ -117,7 +117,7 @@ The skill selects visualizations that fit your question and the data, so that re
 * Name the metric and date range you want to analyze, such as revenue last quarter.
 * Specify the segments, audiences, or channels that you want compared.
 * Ask about content attributes, such as imagery, themes, or messaging, rather than individual files when you want to know why content performs well.
-* Explicitly ask Coworker Chat to remember your default data view. See [Save a default data view](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
+* Explicitly ask Coworker Chat to remember your default data view. See [Save reporting defaults](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
 
 ## Next steps
 

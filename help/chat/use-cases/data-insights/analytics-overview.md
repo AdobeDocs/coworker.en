@@ -89,7 +89,7 @@ The following skills are available for analyzing Customer Journey Analytics or A
   * Name the specific report suite and data view you want to compare when validating data.
   * Complete an analysis first, then ask Coworker Chat to save it as a skill, giving it a clear, descriptive name and noting how often you plan to reuse it.
 
-* Explicitly ask Coworker Chat to remember your default data view for relevant future conversations. See [Save a default data view](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
+* Explicitly ask Coworker Chat to remember your default data view or report suite for relevant future conversations. See [Save reporting defaults](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
 
 ## Next steps
 
