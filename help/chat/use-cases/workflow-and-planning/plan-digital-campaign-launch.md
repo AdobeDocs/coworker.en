@@ -11,14 +11,11 @@ role:
   - Leader
 level: Beginner
 doc-type: Tutorial
-duration: 262
 jira: UGP-22688
 ---
 # Plan a digital campaign launch with [!DNL Coworker]
 
-Planning a digital launch for a new property usually means pulling in analytics, audience, creative, and web teams work that can take weeks. In this video, learn how Adobe Enterprise Coworker plans the digital launch for a new property in Miami from a single conversation. Coworker understands the goal and history from the first message, blends first-party Experience Platform data with live market intelligence from SEMrush, and then builds the audience, customer journey, content experiment, and landing page—while governance, consent, and business rules stay in force with human review where it's needed.
-
->[!VIDEO](https://video.tv.adobe.com/v/3503873?learn=on)
+Planning a digital launch for a new property usually means coordinating analytics, audience, creative, and web teams. Learn how Adobe CX Enterprise Coworker plans a digital launch for a new property in Miami from one conversation. Combine Experience Platform data with market intelligence from [!DNL SEMrush] to build audiences, journeys, content experiments, and landing pages. Keep governance, consent, business rules, and human review in place throughout the launch.
 
 ## Prioritize your day and articulate a goal
 
@@ -75,8 +72,6 @@ A few weeks after launch, return to the campaign conversation to review the camp
 Provide the campaign and benchmark details needed for the analysis. Saved Memory preferences do not preserve an entire campaign workflow or automatically monitor its performance.
 
 For the distinction between saved preferences and conversation history, see [Memory in Coworker](/help/customizations/memory/what-is-memory.md#memory-vs-conversation-history).
-
-<!-- Draft review: Check the accompanying video's campaign follow-up claims against the explicit Memory scope before publication. -->
 
 ## Why Coworker matters for B2C marketing
 

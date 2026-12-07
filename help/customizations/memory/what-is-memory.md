@@ -3,8 +3,6 @@ title: Coworker Memory
 description: Learn about supported preferences in Coworker Memory and their use across conversations. Explore working defaults, response styles, and memory scope boundaries.
 role: User, Developer
 level: Beginner, Intermediate
-doc-type: Feature Video
-duration: 201
 last-substantial-update: 2026-09-22
 jira: KT-22451
 ---
@@ -16,12 +14,6 @@ Use Memory in Adobe CX Enterprise Coworker to save supported professional prefer
 Coworker applies saved preferences automatically when relevant to a later conversation. It does not automatically create memories from inferred habits or ordinary conversation.
 
 <!-- Publication review: Target release is December 16, 2026, for all Coworker customers. Coordinate publication with the release. Capacity limits remain unconfirmed. -->
-
-<!-- Video review: Check business terminology at 00:27, reporting details at 01:43 through 02:24, and editing at 02:45. Reporting preferences and time zone defaults are supported. Align terminology claims with scope exclusions and editing instructions with updates through chat. -->
-
->[!VIDEO](https://video.tv.adobe.com/v/3503657/?quality=12&learn=on)
-
-For written guidance, see [Save a preference](#storing-preferences-in-memory).
 
 ## Supported preferences {#understanding-memory}
 
@@ -42,8 +34,6 @@ State the preference you want Coworker to retain, rather than assuming it will l
 
 1. Ask Coworker to remember a supported preference, such as your default sandbox or preferred output format.
 1. Review the confirmation card or notification in chat when Coworker saves, updates, or removes a memory.
-
-Memory requests do not support partial acceptance. Keep each request focused on a supported preference.
 
 Coworker evaluates whether a requested preference is valid before saving it.
 
@@ -71,13 +61,13 @@ You can also request reporting preferences for datasets, report suites, dimensio
 
 ## Manage your memories {#managing-memory}
 
-Manage memories at the user level. You can view saved memories, delete them, or disable Memory.
+Manage memories at the user level. Go to **[!UICONTROL Customizations]** > **[!UICONTROL Memory]** to view saved memories, delete them, or disable Memory.
 
 To edit a saved preference, ask Coworker to update it in chat. For example, ask it to remember that you now prefer tables instead of charts.
 
 Review the confirmation card or notification in chat when Coworker updates or removes a memory.
 
-<!-- Draft review: Verify exact UI labels and navigation before adding management procedures. Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->
 
 ## Memory and conversation history {#memory-vs-conversation-history}
 
