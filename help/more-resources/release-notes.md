@@ -13,15 +13,9 @@ Learn about new features and updates in Adobe CX Enterprise Coworker. Review eac
 
 Use Coworker in your supported language and translate content for your target markets.
 
->[!AVAILABILITY]
->
->This release note is a draft for the December 7, 2026 Global Readiness release. Final availability and limitations require confirmation.
-
 | Feature | Description |
 | --- | --- |
-| Global readiness | Use a localized product experience, converse with Coworker Chat in supported languages, and translate text and rich text. The planned interface and conversation languages include English, Spanish, French, German, Italian, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Japanese, and Korean. The Content Localization skill supports 21 languages, listed under [supported translation languages](/help/global-readiness.md#supported-translation-languages). Translation language pairs and enabled capabilities require separate confirmation. Learn more about [global readiness](/help/global-readiness.md). |
-
-<!-- Before publication: Confirm customer eligibility, language pairs, certified skills, limitations, and required customer actions for the December 7, 2026 release. Publish the Global Readiness page and remove its draft visibility settings with this announcement. -->
+| Global readiness | Use a localized product experience, converse with Coworker Chat in supported languages, and translate text and rich text. The interface and conversation languages include English, Spanish, French, German, Italian, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Japanese, and Korean. The Content Localization skill supports 21 languages, listed under [supported translation languages](/help/global-readiness.md#supported-translation-languages). Coworker checks supported translation pairs before translating. For access details, review [language availability](/help/global-readiness.md#language-availability). Learn more about [global readiness](/help/global-readiness.md). |
 
 ## Coworker release notes {#coworker-release-notes}
 

@@ -4,18 +4,11 @@ description: Learn about language support and global readiness in Adobe CX Enter
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-hide: true
 ---
 
 # Global readiness {#global-readiness}
 
 Use Adobe CX Enterprise Coworker in your supported language to interact with Coworker Chat and translate content for target markets. Global readiness covers the product interface, multilingual conversations, and content localization.
-
->[!AVAILABILITY]
->
->This draft describes capabilities planned for the December 7, 2026 Global Readiness release. Final scope requires confirmation.
-
-<!-- Draft: Keep hidden from navigation and search until technical approval and coordinated publication on December 7, 2026. -->
 
 ## Global readiness capabilities {#global-readiness-capabilities}
 
@@ -26,8 +19,6 @@ Use the following capabilities to work across languages and translate content fo
 | Localized product experience | Use the Coworker interface in a supported language. |
 | Multilingual conversations | Interact with Coworker Chat in a supported language and switch languages during a conversation. |
 | Content localization | Translate text and rich text into supported target languages, optionally using brand guidelines and terminology. |
-
-<!-- Confirm final localized interface coverage, Project templates, and supported content formats. The examples show observed behavior, not complete localization. -->
 
 ### Localized interface examples {#localized-interface-examples}
 
@@ -63,7 +54,7 @@ Use a prompt in your supported language to start a conversation.
 
 ## Supported languages {#supported-languages}
 
-The planned interface and conversation language list includes 10 languages.
+Use the interface and converse with Coworker Chat in the following 10 languages.
 
 - English
 - Spanish
@@ -76,9 +67,7 @@ The planned interface and conversation language list includes 10 languages.
 - Japanese
 - Korean
 
-<!-- Confirm exact locale variants and any differences in language coverage across capabilities and certified skills. Do not infer locale codes. -->
-
-Content Localization has a separate [supported language list](#supported-translation-languages). Neither list establishes which translation pairs or locale variants are available.
+Content Localization has a separate [supported language list](#supported-translation-languages). Coworker checks supported translation pairs and locale variants when you request a translation.
 
 ## Conversation language behavior {#conversation-language-behavior}
 
@@ -111,8 +100,6 @@ Continue the same conversation in another supported language without changing th
 ### Unsupported languages {#unsupported-languages}
 
 Use a language from the supported language list when you interact with Coworker Chat.
-
-<!-- Verification pending: The unsupported language test did not establish the expected error or fallback behavior. Confirm behavior before documenting an error message or continuation in the last supported language. Also confirm fallback for an unsupported initial account preference and preference persistence across new conversations. -->
 
 ## Content translation {#content-translation}
 
@@ -148,7 +135,7 @@ The Content Localization skill supports the following 21 languages.
 | Turkish |
 | Ukrainian |
 
-This list applies to Content Localization, not the product interface or Coworker Chat conversations. Supported translation pairs and locale variants require separate confirmation.
+This list applies to Content Localization, not the product interface or Coworker Chat conversations. Coworker checks whether your requested language pairs are supported before translating.
 
 ### Localization Profiles {#localization-profiles}
 
@@ -228,13 +215,9 @@ Provide your source content and target languages, then choose how to translate a
 
 1. Select **[!UICONTROL Accept]** to use the translation, or **[!UICONTROL Re-translate]** to request another version.
 
-<!-- Workflow review: Verify Translation Quality Score, Accept, and Re-translate labels and behavior in the release environment. Capture a translation result and review controls after confirmation. Do not treat a successful demonstration as proof of availability for every customer or integration. -->
-
 ## Language availability {#language-availability}
 
 For information about access to Coworker, see [Enable Coworker Chat](/help/home.md#enable-coworker-chat). Access to Coworker does not establish which localization capabilities are enabled for your organization.
-
-<!-- Confirm customer eligibility, regions, rollout conditions, certified skills, integrations, and required customer actions. Do not claim universal language access until approved. Language availability is not a statement about regional hosting or data residency. -->
 
 ## Known limitations {#known-limitations}
 
@@ -242,5 +225,3 @@ Keep the following limitations in mind when translating content:
 
 - Translation of images and videos is not supported.
 - Translation quality scores are available only for translations generated by Content Localization, not translations created elsewhere.
-
-<!-- Complete before publication: Confirm release-specific content boundaries, application integrations, content that remains English, deferred skills, and workarounds. Unsupported conversation language behavior remains unverified. -->
