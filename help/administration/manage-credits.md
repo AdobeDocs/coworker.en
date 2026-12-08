@@ -69,7 +69,7 @@ Use the usage view to monitor consumption for your organization and for each use
 
    ![Credits page showing contract usage, usage for the selected period, and usage charts.](./assets/credits-overview.png)
 
-1. Select the **[!UICONTROL Overview]** tab.
+1. Click **[!UICONTROL Overview]**.
 1. Select a period type from the first dropdown menu, for example, **[!UICONTROL Month]**.
 1. Select a period by using the arrows or the second dropdown menu.
 
@@ -97,12 +97,20 @@ Use the usage view to monitor consumption for your organization and for each use
 
    <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. Select the **[!UICONTROL Credit usage]** tab.
+1. Click **[!UICONTROL Credit usage]**.
 1. Review the table of users.
 
-   The table shows how many credits each user has used this month, their limit, and the percentage of their limit used. You can search, sort, and filter the table, and export it as a CSV file. The table shows when the data was last updated.
+   The page shows the date that usage resets and the date and time that the limits were last updated. The table has the following columns.
 
-   <!-- FLAG: The screenshot shows only the Overview tab. Confirm that the user table is on the Credit usage tab, plus the final columns and filters (PRD V1 lists user, credits this month, limit, % of limit; groups aren't in the December release). -->
+   * **[!UICONTROL User]** shows the name and email address of each user. Click the column heading to sort the table.
+   * **[!UICONTROL Credits this month]** shows the credits the user has used this month.
+   * **[!UICONTROL Monthly limit]** shows the user's limit, or **[!UICONTROL No limit]** if the user is exempt.
+   * **[!UICONTROL % of limit]** shows the percentage of the limit that the user has used, with a progress bar.
+   * **[!UICONTROL Status]** shows whether the user is **[!UICONTROL Active]**, **[!UICONTROL Inactive]**, or has reached the limit (**[!UICONTROL Limit reached]**).
+
+   A counter above the table shows how many users are listed, for example, 50 of 126. To find a user, enter a name or email address in **[!UICONTROL Search]**.
+
+   <!-- FLAG: Confirm whether the table can be filtered or exported as a CSV file (PRD V1), and whether the 50 of 126 counter means paging or a loaded subset. Groups aren't in the December release. -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
@@ -116,20 +124,25 @@ To go to the limit settings, select **[!UICONTROL Manage limits]** on the **[!UI
 
 ## Set monthly credit limits {#set-credit-limits}
 
-Set a monthly credit limit to control how many credits each user can spend. You can set limits for one user, a selection of users, or everyone listed. Limits reset at the start of each calendar month (UTC), independent of your contract period.
+Set a monthly credit limit to control how many credits each user can spend. You can set limits for one user, a selection of users, or all users. Limits reset at the start of each calendar month (UTC), independent of your contract period. The **[!UICONTROL Credit usage]** tab shows the date of the next reset.
 
-1. Open credit management. For instructions, see [Open credit management](#open-credit-management).
-1. Open the list of users.
+1. [Open credit management](#open-credit-management).
+1. Click **[!UICONTROL Credit usage]**.
 
-   The list includes users and technical (service) accounts that have access to Coworker. Users who are blocked from Coworker aren't eligible and don't receive credits.
+   ![Credit usage tab showing the table of users with their monthly limits and the Set limit for all users button.](./assets/credit-usage.png)
 
-   <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
+   The table lists users and technical (service) accounts that have access to Coworker. Users who are blocked from Coworker aren't eligible and don't receive credits.
 
-1. Select one or more users.
+   <!-- FLAG: PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
 
-   If your organization has many users, use search or filters to find them.
+1. Select the users to set a limit for.
 
-1. Select **[!UICONTROL Set limit]**.
+   * To select one user, click the edit icon in the row for the user.
+   * To select several users, select the checkbox next to each user, and then click **[!UICONTROL Set limit]**. To find users, enter a name or email address in **[!UICONTROL Search]**.
+   * To select all users, click **[!UICONTROL Set limit for all users]**.
+
+   <!-- FLAG: The screenshot shows the row edit icon, the row checkboxes, and Set limit for all users, but not the dialog that opens or a Set limit button after you select rows. Confirm the labels and flow for each entry point. -->
+
 1. Choose one of the following options.
 
    * **[!UICONTROL Suggested limit]:** Coworker calculates a monthly limit for each user. For details, see [How the suggested limit is calculated](#suggested-limit).
