@@ -11,6 +11,7 @@ autotag-review: '2026-12-07T23:10:33.149Z'
 # CX Enterprise Coworker {#content}
 
 - [Coworker guide](home.md)
+- [Global readiness](/help/global-readiness.md)
 - [Adobe CX Enterprise Coworker for AI Platforms](/help/ai-platforms.md)
 - Administration {#administration}
   - [Access control for Coworker](./administration/access-control.md)
