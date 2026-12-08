@@ -9,6 +9,12 @@ product_v2:
 
 Use this page to find new and substantially updated content in the CX Enterprise Coworker documentation. Updates are listed by month, with the most recent first. For product changes to Coworker for teams, see the [Coworker for teams release notes](../coworker-for-teams/release-notes.md).
 
+## December 2026 {#dec-2026}
+
+**December 8, 2026**
+
+* Updated: [Coworker Chat workflows](../chat/use-cases/workflows.md). The Orchestrated campaigns section now lists the Orchestrated Campaign Workflow skill, which replaces the Orchestrated Campaign List, Orchestrated Campaign Get, and Orchestrated Campaign Workflow Renderer skills.
+
 ## November 2026 {#nov-2026}
 
 **November 16, 2026**
