@@ -13,7 +13,7 @@ Use this page to find new and substantially updated content in the CX Enterprise
 
 **December 8, 2026**
 
-* Updated: [Coworker Chat workflows](../chat/use-cases/workflows.md). The Orchestrated campaigns section now lists the Orchestrated Campaign Workflow skill, which replaces the Orchestrated Campaign List, Orchestrated Campaign Get, and Orchestrated Campaign Workflow Renderer skills.
+* Updated: [Coworker Chat workflows](../chat/use-cases/workflows.md). The Orchestrated campaigns section, now named Journey Optimizer Orchestrated campaigns, lists the Orchestrated Campaign Workflow skill, which replaces the Orchestrated Campaign List, Orchestrated Campaign Get, and Orchestrated Campaign Workflow Renderer skills.
 
 ## November 2026 {#nov-2026}
 

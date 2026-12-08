@@ -270,7 +270,7 @@ Use Coworker Chat to plan, generate, evaluate, and refine campaign message copy 
 
 * [Coworker for content management](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/content-management/content-management-coworker-skills){target="_blank"} provides details on content management tools and available skills in Adobe Journey Optimizer.
 
-## Orchestrated campaigns
+## Journey Optimizer Orchestrated campaigns
 
 Use Coworker Chat to find and inspect orchestrated campaigns, and to draw their activity graphs, in Adobe Journey Optimizer. This skill is read-only: creating, editing, publishing, or deleting orchestrated campaigns is not supported, and orchestrated campaign analytics and performance reporting are not supported.
 
