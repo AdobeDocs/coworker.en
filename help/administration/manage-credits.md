@@ -57,36 +57,58 @@ Limits are off by default. Until you set a limit, nothing changes for your users
 1. Open the profile menu and select **[!UICONTROL Admin settings]**.
 1. Select **[!UICONTROL Credits]**.
 
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
+   The **[!UICONTROL Credits]** page opens with two tabs: **[!UICONTROL Overview]** and **[!UICONTROL Credit usage]**.
 
-<!-- FLAG: The PRD uses "Admin Settings > Credits > Credit usage". The demo used "Credit management". Confirm the card, page, and tab names. -->
+   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
 
 ## View credit usage {#view-credit-usage}
 
 Use the usage view to monitor consumption for your organization and for each user. Usage data refreshes within four hours, so recent activity might not appear yet.
 
-1. Open credit management. For instructions, see [Open credit management](#open-credit-management).
-1. Review the organization summary, which shows:
+1. [Open credit management](#open-credit-management).
 
-   * **[!UICONTROL Licensed]:** The credits included in your contract.
-   * **[!UICONTROL Consumed]:** The Coworker credits your organization has used.
-   * **[!UICONTROL Available]:** The credits that remain (licensed minus consumed).
-   * **[!UICONTROL Usage %]:** The share of licensed credits that you have used.
-   * **Contract period:** The start and end dates of your contract.
+   ![Credits page showing contract usage, usage for the selected period, and usage charts.](./assets/credits-overview.png)
+
+1. Select the **[!UICONTROL Overview]** tab.
+1. Select a period type from the first dropdown menu, for example, **[!UICONTROL Month]**.
+1. Select a period by using the arrows or the second dropdown menu.
+
+   All dates are in UTC. The page shows the date that the data runs through.
+
+1. Review **[!UICONTROL Contract usage]**, which shows your usage for the whole contract period.
+
+   * A progress bar shows the credits used out of your total contract credits, for example, 3,297 of 40,000 credits used (8%), and the credits remaining.
+   * A status indicator shows whether you are within your limit, for example, **[!UICONTROL Within limit]**.
+   * The data source (**[!UICONTROL License usage]**) and the date and time of the last update appear below the progress bar.
+
+1. Review the summary cards for the selected period.
+
+   * **[!UICONTROL Contract credits]** shows the credits included in your contract, with the start and end dates of the contract period.
+   * **[!UICONTROL Used]** shows the credits used in the selected period, with a comparison to the previous period.
+   * **[!UICONTROL Remaining]** shows the credits that remain in your contract, with the daily average usage for the selected period.
 
    Consumed credits reset on the anniversary of your license start date. Unused credits don't carry over.
 
-   <!-- FLAG: Confirm exact UI labels (PRD: Licensed, Consumed, Available, Usage %, contract start/end). Demo used "total license credits", "credits used", "remaining credits". -->
+1. Review the usage charts.
 
-1. Review credit usage over time. Switch between monthly and cumulative views, and choose a period of 3, 6, or 12 months, or a custom range. The cumulative view shows a licensed credits line, so you can see whether you're on track for your contract.
+   * **[!UICONTROL Cumulative usage]** shows the running total of credits used in the selected period.
+   * **[!UICONTROL Daily usage]** shows the credits used each day in the selected period. A dashed line shows the daily average.
+   * **[!UICONTROL Monthly totals]** shows the credits used in each month of your contract period. Select a month to view it. The first month can cover only part of the month if your contract period starts partway through it.
 
-   <!-- FLAG: PRD V4 is marked Done and describes the monthly/cumulative toggle and periods. Confirm default view. The demo also mentioned daily usage. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
 
-1. Review the table of users to see how many credits each user has used this month, their limit, and the percentage of their limit used. You can search, sort, and filter the table, and export it as a CSV file. The table shows when the data was last updated.
+1. Select the **[!UICONTROL Credit usage]** tab.
+1. Review the table of users.
 
-   <!-- FLAG: PRD V1 lists columns user, credits this month, limit, % of limit. Confirm final columns and filters (PRD says filter by group, status, date, but groups aren't in the December release). -->
+   The table shows how many credits each user has used this month, their limit, and the percentage of their limit used. You can search, sort, and filter the table, and export it as a CSV file. The table shows when the data was last updated.
+
+   <!-- FLAG: The screenshot shows only the Overview tab. Confirm that the user table is on the Credit usage tab, plus the final columns and filters (PRD V1 lists user, credits this month, limit, % of limit; groups aren't in the December release). -->
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
+
+To go to the limit settings, select **[!UICONTROL Manage limits]** on the **[!UICONTROL Overview]** tab.
+
+<!-- FLAG: Confirm where Manage limits leads. -->
 
 >[!NOTE]
 >
@@ -103,8 +125,12 @@ Set a monthly credit limit to control how many credits each user can spend. You 
 
    <!-- FLAG: Confirm the name of the control or tab for limits. PRD says technical accounts are IMS users, are eligible, and get no special experience in Phase 1. -->
 
-1. Select one or more users. If your organization has many users, use search or filters to find them.
-1. Select **[!UICONTROL Set limit]**, and then choose one of the following options:
+1. Select one or more users.
+
+   If your organization has many users, use search or filters to find them.
+
+1. Select **[!UICONTROL Set limit]**.
+1. Choose one of the following options.
 
    * **[!UICONTROL Suggested limit]:** Coworker calculates a monthly limit for each user. For details, see [How the suggested limit is calculated](#suggested-limit).
    * **[!UICONTROL Custom limit]:** Enter the number of credits that the selected users can spend each month. For example, enter 100 to limit 50 selected users to 100 credits per month each. Enter 0 to let a user open Coworker but block them from submitting prompts.
@@ -115,7 +141,7 @@ Set a monthly credit limit to control how many credits each user can spend. You 
 1. Review the summary of your selection.
 1. Select **[!UICONTROL Apply]**.
 
-   The users list shows the monthly limit for each selected user. New users get the default limit from their first use, if you set one.
+   The users list now shows the monthly limit for each selected user. New users get the default limit from their first use, if you set one.
 
    <!-- TODO: Add screenshot of the limit options and review summary. -->
 
