@@ -78,7 +78,7 @@ The planned interface and conversation language list includes 10 languages.
 
 <!-- Confirm exact locale variants and any differences in language coverage across capabilities and certified skills. Do not infer locale codes. -->
 
-Content translation uses source and target language pairs. This list does not establish which translation pairs or locale variants are available.
+Content Localization has a separate [supported language list](#supported-translation-languages). Neither list establishes which translation pairs or locale variants are available.
 
 ## Conversation language behavior {#conversation-language-behavior}
 
@@ -119,6 +119,36 @@ Use a language from the supported language list when you interact with Coworker 
 Use Content Localization to translate text and rich text into one or more languages by asking in everyday language. Your translations can reflect your brand's voice, tone, and approved terminology. Each translation includes a quality score to help you review it. Translations are not final until you accept them.
 
 You can request several target languages in one conversation. Coworker checks the language pairs and asks for clarification when a target language has several variants.
+
+### Supported translation languages {#supported-translation-languages}
+
+The Content Localization skill supports the following 21 languages.
+
+| Language |
+| --- |
+| Arabic |
+| Brazilian Portuguese |
+| Bulgarian |
+| Croatian |
+| Czech |
+| Danish |
+| English |
+| French |
+| German |
+| Hindi |
+| Hungarian |
+| Italian |
+| Japanese |
+| Korean |
+| Macedonian |
+| Simplified Chinese |
+| Spanish |
+| Swedish |
+| Traditional Chinese |
+| Turkish |
+| Ukrainian |
+
+This list applies to Content Localization, not the product interface or Coworker Chat conversations. Supported translation pairs and locale variants require separate confirmation.
 
 ### Localization Profiles {#localization-profiles}
 

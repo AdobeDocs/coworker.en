@@ -19,7 +19,7 @@ Use Coworker in your supported language and translate content for your target ma
 
 | Feature | Description |
 | --- | --- |
-| Global readiness | Use a localized product experience, converse with Coworker Chat in supported languages, and translate text and rich text. The planned interface and conversation languages include English, Spanish, French, German, Italian, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Japanese, and Korean. Translation language pairs and enabled capabilities require separate confirmation. Learn more about [global readiness](/help/global-readiness.md). |
+| Global readiness | Use a localized product experience, converse with Coworker Chat in supported languages, and translate text and rich text. The planned interface and conversation languages include English, Spanish, French, German, Italian, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Japanese, and Korean. The Content Localization skill supports 21 languages, listed under [supported translation languages](/help/global-readiness.md#supported-translation-languages). Translation language pairs and enabled capabilities require separate confirmation. Learn more about [global readiness](/help/global-readiness.md). |
 
 <!-- Before publication: Confirm customer eligibility, language pairs, certified skills, limitations, and required customer actions for the December 7, 2026 release. Publish the Global Readiness page and remove its draft visibility settings with this announcement. -->
 
