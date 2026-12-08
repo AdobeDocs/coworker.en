@@ -111,29 +111,27 @@ You can request several target languages in one conversation. Coworker checks th
 
 The Content Localization skill supports the following 21 languages.
 
-| Language |
-| --- |
-| Arabic |
-| Brazilian Portuguese |
-| Bulgarian |
-| Croatian |
-| Czech |
-| Danish |
-| English |
-| French |
-| German |
-| Hindi |
-| Hungarian |
-| Italian |
-| Japanese |
-| Korean |
-| Macedonian |
-| Simplified Chinese |
-| Spanish |
-| Swedish |
-| Traditional Chinese |
-| Turkish |
-| Ukrainian |
+- Arabic
+- Brazilian Portuguese
+- Bulgarian
+- Croatian
+- Czech
+- Danish
+- English
+- French
+- German
+- Hindi
+- Hungarian
+- Italian
+- Japanese
+- Korean
+- Macedonian
+- Simplified Chinese
+- Spanish
+- Swedish
+- Traditional Chinese
+- Turkish
+- Ukrainian
 
 This list applies to Content Localization, not the product interface or Coworker Chat conversations. Coworker checks whether your requested language pairs are supported before translating.
 
