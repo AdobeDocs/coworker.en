@@ -9,6 +9,32 @@ product_v2:
 
 Coworker for teams releases operate on a continuous delivery model which allows for a more scalable, phased approach to feature deployment.
 
+## December 2026 {#dec-2026}
+
+**Release date: December 4, 2026**
+
+* See clearer subdomain statuses and guidance for completing setup.
+* Review DNS records and add senders from verified subdomains.
+* Sort subdomain and sender tables by their column headings.
+* Subdomain limits and duplicate setups explain problems in your language.
+* Resize trial administration columns to read longer labels and dates.
+* Email editing and administration labels use more consistent casing.
+* Submit email custom instructions directly with the Enter key.
+* Email suggestions stay within reach when editing panels resize.
+* Email sections keep scrolling smoothly during slow drag movements.
+* Selected response options have clearer, easier-to-read descriptions.
+* Onboarding progress and announcements follow your selected language.
+* Additional brand writing styles show labels in your language.
+* Required logo fields explain missing information in your language.
+* Suppression email validation follows your selected application language.
+* Keyboard focus returns after adding your first suppressed contact.
+* Italian template headings use the corrected wording for creators.
+* Replacing logos preserves usage guidelines for future content generation.
+* Logo replacement errors explain the problem while preserving your edits.
+* Unreachable brand websites show helpful guidance for trying again.
+* Skill save errors stay visible without losing your draft.
+* Send attached files in chat without adding a message.
+
 ## November 2026 {#nov-2026}
 
 **Release date: November 25, 2026**
