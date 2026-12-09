@@ -54,8 +54,8 @@ Limits are off by default. Until you set a limit, nothing changes for your users
 ## Open credit management {#open-credit-management}
 
 1. Open the Coworker experience. For instructions, see [Sign in to Coworker](/help/chat/ui-guide.md#sign-in).
-1. Open the profile menu and select **[!UICONTROL Admin settings]**.
-1. Select **[!UICONTROL Credits]**.
+1. Open the profile menu and click **[!UICONTROL Admin settings]**.
+1. Click **[!UICONTROL Credits]**.
 
    The **[!UICONTROL Credits]** page opens with two tabs: **[!UICONTROL Overview]** and **[!UICONTROL Credit usage]**.
 
@@ -114,7 +114,7 @@ Use the usage view to monitor consumption for your organization and for each use
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
-To go to the limit settings, select **[!UICONTROL Manage limits]** on the **[!UICONTROL Overview]** tab.
+To go to the limit settings, click **[!UICONTROL Manage limits]** on the **[!UICONTROL Overview]** tab.
 
 <!-- FLAG: Confirm where Manage limits leads. -->
 
@@ -152,7 +152,7 @@ Set a monthly credit limit to control how many credits each user can spend. You 
    <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. Review the summary of your selection.
-1. Select **[!UICONTROL Apply]**.
+1. Click **[!UICONTROL Apply]**.
 
    The users list now shows the monthly limit for each selected user. New users get the default limit from their first use, if you set one.
 
