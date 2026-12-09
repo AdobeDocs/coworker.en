@@ -10,6 +10,15 @@ product_v2:
 
 Use Adobe CX Enterprise Coworker for AI Platforms to get marketing insights in the AI tools you already use. Ask questions in natural language without switching tools. Find the product listed as Adobe CX Enterprise Coworker in each platform.
 
+>[!IMPORTANT]
+>
+>The [!DNL Real-Time CDP] MCP Beta ends on January 31, 2027. After this date, you can no longer connect MCP clients to the Beta server.
+>
+>For continued work with [!DNL Real-Time CDP], use [!DNL Adobe CX Enterprise Coworker for AI Platforms].
+>Review the [prerequisites](#prerequisites) and [setup instructions](#set-up-coworker) for [!DNL Claude], [!DNL ChatGPT], or [!DNL Microsoft Copilot].
+>
+>This notice applies only to [!DNL Real-Time CDP] MCP Beta, not to [!DNL Adobe CX Enterprise Coworker].
+
 Find available platforms and their setup instructions in [Set up Coworker](#set-up-coworker).
 
 There's no additional cost to use Coworker in AI platforms. It's included in your CX Enterprise Coworker license, and usage draws from the same AI credits as other Coworker features. For more information, see [Adobe Experience Platform agent jobs and AI credits consumption](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/overview/ai-credit-consumption){target="_blank"}.
