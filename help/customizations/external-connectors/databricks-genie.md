@@ -22,10 +22,10 @@ Use the [!DNL Databricks Genie One] external connector to ask questions about yo
 
 The connector configuration process has two separate parts:
 
-* **Organization setup:** An administrator connects Coworker to a [!DNL Databricks] workspace, configures the OAuth app connection, and selects the tools that members can use.
+* **Organization setup:** An administrator connects Coworker to a [!DNL Databricks] workspace and configures the OAuth app connection.
 * **Member access:** Each member signs in with their own [!DNL Databricks] identity. Access follows the permissions of that person.
 
-**[!UICONTROL Each person signs in]** is the only supported sign-in option. The connector uses OAuth user-to-machine (U2M) authorization. Organization service principal sign-in is not supported.
+Each person signs in with their own account. The connector uses OAuth user-to-machine (U2M) authorization. Organization service principal sign-in is not supported.
 
 Coworker does not grant additional [!DNL Databricks] permissions. [!DNL Databricks] enforces [!DNL Unity Catalog] permissions on every request using the identity of the signed-in person.
 
@@ -36,7 +36,7 @@ This connector works with [!DNL Databricks Genie One]. It does not support legac
 Before you begin, make sure that you have the following:
 
 * **For organization setup:** An account with permission to manage organization connectors in Coworker.
-* **For the [!DNL Databricks] workspace:** The HTTPS URL of a workspace where [!DNL Genie One] is available.
+* **For the [!DNL Databricks] workspace:** The hostname of a workspace where [!DNL Genie One] is available. You also need the workspace ID when connecting through a custom or legacy regional URL.
 * **For per-person sign-in:** A [!DNL Databricks] OAuth app connection and its client ID. You also need a [!DNL Databricks] administrator who can register the Coworker redirect URL.
 * **For OAuth scopes:** The `ai-gateway` scope for [!DNL Genie One] access and `offline_access` for refresh tokens.
 * **For [!DNL Databricks] access:** Workspace, [!DNL Genie], and data permissions for each member. Coworker does not grant these permissions.
@@ -57,42 +57,40 @@ Administrators make the [!DNL Databricks Genie One] connector available to every
 
 1. Open **[!UICONTROL Customizations]**, select **[!UICONTROL Org]**, and then select **[!UICONTROL External Connectors]**. On the **[!UICONTROL Databricks Genie One]** card, select **[!UICONTROL Configure]**.
 
-1. In the connector setup dialog, enter your workspace URL or the [!DNL Genie One] MCP URL in **[!UICONTROL Server URL]**. Coworker saves the source in this format:
-
-   ```text
-   https://<workspace-host>/ai-gateway/mcp-services/system.ai.genie_one_mcp
-   ```
-
-   Use the URL for your own workspace. Coworker rejects URLs that do not use HTTPS or that use unsupported paths. Legacy [!DNL Genie] space URLs, such as `/api/2.0/mcp/genie/<space-id>`, are not supported.
-
-1. Complete the OAuth app settings for **[!UICONTROL Each person signs in]**. Each member authorizes the app with their own [!DNL Databricks] identity.
+1. In the **[!UICONTROL Configure Databricks Genie One]** dialog, complete the **[!UICONTROL Connection settings]**:
 
    | Setting | Description |
    | --- | --- |
-   | **[!UICONTROL Redirect URL]** | Read-only. Copy this URL, and add it when you register Coworker as an OAuth app connection in your [!DNL Databricks] account console. For instructions, select **[!UICONTROL How to add an OAuth app connection]** in the dialog. The redirect URL differs between environments, so always copy it from the dialog. |
-   | **[!UICONTROL OAuth app client ID]** | Required. The client ID that [!DNL Databricks] shows after you create the app connection. Coworker uses it to send each person to the [!DNL Databricks] sign-in page. |
-   | **[!UICONTROL OAuth app client secret]** | Optional. Enter the secret only if you created the app connection as a confidential client. Without a client secret, the app uses a public client configuration. |
+   | **[!UICONTROL Workspace hostname]** | Required. Your workspace hostname, such as `<workspace>.cloud.databricks.com`, `<workspace>.gcp.databricks.com`, or `<workspace>.azuredatabricks.net`. |
+   | **[!UICONTROL Workspace ID]** | Optional for per-workspace URLs. Required when connecting through a [!DNL Databricks] custom or legacy regional URL. |
+
+   Coworker fills in **[!UICONTROL Server URL]** automatically from the workspace settings. Do not enter a legacy [!DNL Genie] space MCP URL.
+
+1. Under **[!UICONTROL Authentication]**, enter the credentials for your workspace OAuth application. Each member authorizes the app with their own [!DNL Databricks] identity.
+
+   | Setting | Description |
+   | --- | --- |
+   | **[!UICONTROL Client ID]** | Required. The client ID that [!DNL Databricks] shows after you create the app connection. Coworker uses it to send each person to the [!DNL Databricks] sign-in page. |
+   | **[!UICONTROL Client secret]** | Optional. Enter the secret only if you created the app connection as a confidential client. Without a client secret, the app uses a public client configuration. |
 
    The connector requests the `ai-gateway` scope for [!DNL Genie One] access and `offline_access` for refresh tokens. A token with the `genie` scope returns HTTP 403 from [!DNL Genie One]. Do not use `genie` in place of `ai-gateway`.
 
-   Coworker derives the OAuth URLs from the workspace. The authentication type and connection protocol are fixed and read-only. Follow the approval process of your organization for the OAuth app and the access it requests.
+   For registration instructions, select **[!UICONTROL Workspace OAuth app setup]**. Follow the approval process of your organization for the OAuth app and the access it requests.
 
-1. Under **[!UICONTROL Tools available to users]**, choose the tools that members can use. The connector provides the following tools, all available by default:
+   ![Configure Databricks Genie One dialog with an automatically generated server URL, workspace hostname and workspace ID fields, per-person OAuth client credentials, MCP protocol, and a 300-second read timeout.](./assets/databricks-genie/databricks-genie-one-org.png){width="594" zoomable="yes"}
 
-   | Tool | Description |
-   | --- | --- |
-   | `genie_ask` | Ask [!DNL Genie] a question. |
-   | `genie_poll_response` | Check the status of a response that is still in progress. |
-   | `genie_get_query_result` | Retrieve query results. |
-   | `genie_cancel_response` | Cancel a response. |
+1. Review **[!UICONTROL Connection details]**, and then select **[!UICONTROL Save connection]**. The protocol is MCP, and the read timeout is 300 seconds.
 
-   To block a tool for everyone in your organization, remove its tag. Coworker saves removed tools as exclusions for your organization. At least one tool must stay enabled. After you remove a tool, the **[!UICONTROL Restore all tools]** option appears. Select it to clear the exclusions and make all tools available again.
+1. Open the saved connection configuration to sign in and test its tools.
 
-   Members can see and use only the tools that you leave enabled, and they cannot change the tool selection. Enabling a tool does not give members additional [!DNL Databricks] permissions. The tool timeout is fixed at 300 seconds.
+The connector provides the following tools:
 
-1. Review **[!UICONTROL Access and permissions]**, and then select **[!UICONTROL Save connection]**. The **[!UICONTROL Databricks Genie One]** card shows **[!UICONTROL Configuration saved]**.
-
-   Select **[!UICONTROL View configuration]** to review the workspace, authentication, enabled tools, and tool timeout. Then select **[!UICONTROL Test]** to check the connection.
+| Tool | Description |
+| --- | --- |
+| `genie_ask` | Ask [!DNL Genie] a question. |
+| `genie_poll_response` | Check the status of a response that is still in progress. |
+| `genie_get_query_result` | Retrieve query results. |
+| `genie_cancel_response` | Cancel a response. |
 
 A successful test does not confirm that each member has the required [!DNL Databricks] permissions.
 
@@ -120,8 +118,8 @@ If setup, sign-in, or access fails, check the following with your administrator:
 
 | Issue | What to check |
 | --- | --- |
-| The server URL is rejected | The URL uses HTTPS and is either the workspace origin or the exact [!DNL Genie One] MCP URL. Remove legacy [!DNL Genie] space paths and other unsupported paths. |
-| OAuth sign-in fails or the redirect URL does not match | The [!DNL Databricks] OAuth app connection has the exact redirect URL from the same Coworker environment. The client ID and, if used, the client secret are correct. |
+| The server URL does not resolve | Enter the correct workspace hostname. Include the workspace ID when using a custom or legacy regional URL. Coworker generates the server URL from these settings. |
+| OAuth sign-in fails or the redirect URL does not match | The [!DNL Databricks] OAuth app connection has the redirect URL registered for the intended Coworker environment. The client ID and, if used, the client secret are correct. |
 | [!DNL Genie One] returns HTTP 403 | The OAuth token has the `ai-gateway` scope, not the `genie` scope. The connector also requests `offline_access` for refresh tokens. |
 | Sign-in succeeds, but [!DNL Genie] requests fail | The signed-in member has the required workspace, [!DNL Genie], and data permissions. Your administrator can review the technical details and the enabled tools. |
 | A member cannot see or configure the connector | An administrator must configure [!DNL Databricks Genie One] in the **[!UICONTROL Org]** view first. Members cannot create this connection. |
