@@ -16,7 +16,7 @@ autotag-review: '2026-12-07T23:10:33.149Z'
 - Administration {#administration}
   - [Access control for Coworker](./administration/access-control.md)
   - [Audit Coworker events](./administration/audit.md)
-  - {hide-from-toc} [Manage Coworker credits](./administration/manage-credits.md)
+  - [Manage Coworker credits](./administration/manage-credits.md)
 - Coworker Chat {#chat}
   - [About Coworker Chat](./chat/overview.md)
   - [Get started using Coworker Chat](./chat/ui-guide.md)

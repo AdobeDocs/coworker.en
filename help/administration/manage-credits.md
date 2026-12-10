@@ -4,10 +4,12 @@ description: Learn how to view credit usage, set monthly credit limits for users
 last-substantial-update: '2026-12-02T00:00:00.000Z'
 level: Beginner
 role: Admin
-hide: true
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
+feature_v2:
+  - id: 581cd6ce-99bf-5c0a-91a6-4c785bc9bf93
+    internal-label: Admin settings
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
