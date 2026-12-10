@@ -36,4 +36,4 @@ Coworker for teams preserves C2PA metadata associated with supported image asset
 
 * [Generative AI content transparency](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/overview/content-transparency){target="_blank"}
 * [Adobe Experience Cloud Generative AI User Guidelines](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html){target="_blank"}
-* [Guardrails and limitations](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/content-management/generate-content/gs-generative#generative-guardrails){target="_blank"}
+* [Guardrails and limitations](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/generate-content/gs-generative#generative-guardrails){target="_blank"}
