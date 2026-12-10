@@ -11,6 +11,10 @@ Use this page to find new and substantially updated content in the CX Enterprise
 
 ## December 2026 {#dec-2026}
 
+**December 10, 2026**
+
+* New: [Manage credits in Coworker](../administration/manage-credits.md). Administrators can view organization and user credit usage, set monthly credit limits, and understand alerts and enforcement when limits are reached.
+
 **December 8, 2026**
 
 * Updated: [Coworker Chat workflows](../chat/use-cases/workflows.md). The Orchestrated campaigns section, now named Journey Optimizer Orchestrated campaigns, lists the Orchestrated Campaign Workflow skill, which replaces the Orchestrated Campaign List, Orchestrated Campaign Get, and Orchestrated Campaign Workflow Renderer skills.

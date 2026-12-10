@@ -9,6 +9,14 @@ product_v2:
 
 Learn about new features and updates in Adobe CX Enterprise Coworker. Review each release by date.
 
+## December 10, 2026 {#december-10-2026}
+
+Manage Coworker credits and control usage across your organization.
+
+| Feature | Description |
+| --- | --- |
+| Manage credits | Administrators can view contracted, available, and consumed credits, monitor usage for the organization and individual users, and set monthly credit limits. Learn more about [managing credits](/help/administration/manage-credits.md). |
+
 ## December 7, 2026 {#december-7-2026}
 
 Use Coworker in your supported language and translate content for your target markets.
