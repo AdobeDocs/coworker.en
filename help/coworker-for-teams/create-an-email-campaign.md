@@ -118,27 +118,37 @@ Click **Sender Settings** to use the AI buttons to help refine your email's subj
 
 **Desktop and Mobile view**
 
-Select the mobile or desktop icon to see how your email will render in each format and make changes as needed.
+Select the mobile or desktop icon to see how your email renders in each format and make changes as needed.
+
+![](./assets/create-an-email-campaign-5.png)
 
 **Version history**
 
 Click the Version history icon to review all previous versions of your email, and revert to one if desired.
 
+![](./assets/create-an-email-campaign-6.png)
+
 **Generate images and text**
 
 Select an image or body of text and click the AI icon to generate or regenerate the content. 
 
-Images: Enter a prompt to have an image created or edited for you.
+**Images**: Enter a prompt to have an image created or edited for you.
 
-Text: Make text shorter or longer, update its tone, or have it completely rewritten. You can also enter custom instructions.
+![](./assets/create-an-email-campaign-7.png)
+
+**Text**: Make text shorter or longer, update its tone, or have it completely rewritten. You can also enter custom instructions.
+
+![](./assets/create-an-email-campaign-8.png)
 
 **Edit images in Adobe Express**
 
 Use Adobe Express to edit your images in Coworker for teams. You can use it with or without a license.
 
-Users with a license: You have full access to the Adobe Express Web editor, enabling you to adjust asset settings, generate content with Firefly, add text, and apply additional customizations. For full details, refer to [Adobe Express documentation](https://helpx.adobe.com/express/web.html).
+![](./assets/create-an-email-campaign-9.png)
 
-Users without a license: You can use any of the following tools:
+**Users with a license**: You have full access to the Adobe Express Web editor, enabling you to adjust asset settings, generate content with Firefly, add text, and apply additional customizations. For full details, refer to [Adobe Express documentation](https://helpx.adobe.com/express/web.html).
+
+**Users without a license**: You can use any of the following tools:
 
 * Resize Image
 * Remove Background
@@ -153,7 +163,7 @@ Before launching, send the campaign to yourself so you can review it in a real i
 >
 >At this time, you can only send a test email to yourself, and only one at a time.
 
-![](./assets/create-an-email-campaign-5.png)
+![](./assets/create-an-email-campaign-10.png)
 
 ## Step 6: Launch your campaign
 
