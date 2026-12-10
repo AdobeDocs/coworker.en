@@ -9,6 +9,8 @@ product_v2:
 
 Learn about new features and updates in Adobe CX Enterprise Coworker. Review each release by date.
 
+**Related:** [[!UICONTROL Coworker for teams] release notes](../coworker-for-teams/release-notes.md).
+
 ## December 10, 2026 {#december-10-2026}
 
 Manage Coworker credits and control usage across your organization.
@@ -24,10 +26,6 @@ Use Coworker in your supported language and translate content for your target ma
 | Feature | Description |
 | --- | --- |
 | Global readiness | Use a localized product experience, converse with Coworker Chat in supported languages, and translate text and rich text. The interface and conversation languages include English, Spanish, French, German, Italian, Brazilian Portuguese, Simplified Chinese, Traditional Chinese, Japanese, and Korean. The Content Localization skill supports 21 languages, listed under [supported translation languages](/help/global-readiness.md#supported-translation-languages). Coworker checks supported translation pairs before translating. For access details, review [language availability](/help/global-readiness.md#language-availability). Learn more about [global readiness](/help/global-readiness.md). |
-
-## Coworker for teams release notes {#coworker-release-notes}
-
-* See [[!UICONTROL Coworker for teams] release notes](../coworker-for-teams/release-notes.md) for feature enhancements and fixes. Releases are delivered continuously.
 
 ## CX Enterprise central release notes {#cx-enterprise-release-notes}
 
