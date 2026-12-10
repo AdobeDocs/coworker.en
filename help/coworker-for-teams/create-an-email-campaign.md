@@ -106,13 +106,44 @@ There are two ways to update your content.
   * "Shorten the body copy."
   * "Make the call to action stronger."
 
-You can also use the AI buttons to help refine your Subject or Preheader. 
+Click **Sender Settings** to use the AI buttons to help refine your email's subject or preheader. 
 
-![](./assets/create-an-email-campaign-4.png)
+![](./assets/create-an-email-campaign-4.png){width="600" zoomable="yes"}
 
 >[!TIP]
 >
->Press the escape key any time you are in a Campaigns Coworker editor or dialogue (campaigns, journey, etc.) to quickly exit.
+>Press the escape key any time you are in a Coworker for teams editor or dialogue (campaigns, journey, etc.) to quickly exit.
+
+### Actions in the Editor
+
+**Desktop and Mobile view**
+
+Select the mobile or desktop icon to see how your email will render in each format and make changes as needed.
+
+**Version history**
+
+Click the Version history icon to review all previous versions of your email, and revert to one if desired.
+
+**Generate images and text**
+
+Select an image or body of text and click the AI icon to generate or regenerate the content. 
+
+Images: Enter a prompt to have an image created or edited for you.
+
+Text: Make text shorter or longer, update its tone, or have it completely rewritten. You can also enter custom instructions.
+
+**Edit images in Adobe Express**
+
+Use Adobe Express to edit your images in Coworker for teams. You can use it with or without a license.
+
+Users with a license: You have full access to the Adobe Express Web editor, enabling you to adjust asset settings, generate content with Firefly, add text, and apply additional customizations. For full details, refer to [Adobe Express documentation](https://helpx.adobe.com/express/web.html).
+
+Users without a license: You can use any of the following tools:
+
+* Resize Image
+* Remove Background
+* Crop Image
+* Convert to JPEG or PNG
 
 ## Step 5: Send a test email
 
@@ -157,3 +188,7 @@ Make sure your CSV file does not contain "rich" hidden characters.
 **How do I share a draft campaign with a teammate for review?**
 
 There is no "share" button at this time. However, you can download the content as HTML, or export it as a PDF or Word doc.
+
+**Does Adobe preserve credentials on images?**
+
+Yes, exporting or downloading preserves your content credentials, and any email landing in the end user inbox (either by sending a test email or launching a campaign) preserves content credentials. [Learn more](/help/coworker-for-teams/c2pa-metadata.md)
