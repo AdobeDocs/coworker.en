@@ -53,6 +53,7 @@ autotag-review: '2026-12-07T23:10:33.149Z'
     - Data Onboarding {#data-onboarding}
       - {hide-from-toc} [Onboard data with Coworker](./agents/data-onboarding-skill.md)
     - Data Management {#data-management}
+      - [Prepare and manage data with SQL](./chat/use-cases/data-management/sql-data-prep.md)
       - [Manage data lake retention](./chat/use-cases/data-management/manage-data-lake-retention.md)
     - Audiences {#audiences}
       - [Assess platform health and build audiences](./chat/use-cases/audiences/create-audience-from-natural-language.md)
