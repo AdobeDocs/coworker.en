@@ -54,9 +54,11 @@ For example, you can:
 
 Coworker can ask follow-up questions when additional information is required, such as identifying the appropriate dataset or confirming the time zone for a schedule.
 
-A query preview returns up to five rows. To run a read-only query and retrieve more rows in Coworker, use [Execute Query](../data-insights/sql-execution.md).
+A query preview returns up to five rows. To run and work with queries directly in Experience Platform, see the [Query Editor UI guide](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide).
 
-![Coworker response showing a five-row preview of SQL query results and options to save the query as a template or schedule it for recurring execution.](./assets/sql-data-prep/query-preview.png)
+<!-- To run a read-only query and retrieve more rows in Coworker, use [Execute Query](../data-insights/sql-execution.md). -->
+
+![Coworker response showing a five-row preview of SQL query results and options to save the query as a template or schedule it for recurring execution.](../../assets/sql-data-prep/query-preview.png)
 
 ### Generate SQL from natural language {#generate-sql}
 
@@ -70,7 +72,7 @@ For example:
 
 Coworker returns the generated SQL and can run the query to preview the results.
 
-![Coworker response showing generated SQL for summarizing customer engagement by event type, followed by a table preview of total events and unique customers and an analysis of the results.](./assets/sql-data-prep/authoring-result.png)
+![Coworker response showing generated SQL for summarizing customer engagement by event type, followed by a table preview of total events and unique customers and an analysis of the results.](../.../../assets/sql-data-prep/authoring-result.png)
 
 ### Optimize existing SQL {#optimize-sql}
 
@@ -105,7 +107,7 @@ For example:
 
 If the supplied query is already optimized, Coworker can determine that no modification is required and explain its assessment.
 
-![Coworker response analyzing an existing SQL query for optimization and explaining that no changes are required, with query-plan findings and an equivalence assessment.](./assets/sql-data-prep/optimize-query.png)
+![Coworker response analyzing an existing SQL query for optimization and explaining that no changes are required, with query-plan findings and an equivalence assessment.](../../assets/sql-data-prep/optimize-query.png)
 
 SQL generated through the SQL authoring capability is already optimized. You do not need to submit newly generated SQL separately for optimization.
 
@@ -136,7 +138,7 @@ For example:
 
 After Coworker corrects the query, ask it to run the query and preview the results.
 
-![Coworker response diagnosing an SQL query error caused by incorrect product ID field names and providing corrected SQL that uses the product_id fields.](./assets/sql-data-prep/diagnose-error.png)
+![Coworker response diagnosing an SQL query error caused by incorrect product ID field names and providing corrected SQL that uses the product_id fields.](../../assets/sql-data-prep/diagnose-error.png)
 
 ### Schedule queries and configure alerts {#schedule-queries}
 
@@ -150,7 +152,7 @@ If required information is missing or ambiguous, Coworker asks follow-up questio
 
 After you confirm the required scheduling details, Coworker returns a summary of the saved query template, schedule, time zone, status, and failure alert.
 
-![Coworker response confirming a scheduled SQL query, including the saved template, schedule, time zone, end date, schedule status, and failure alert.](./assets/sql-data-prep/schedule-query.png)
+![Coworker response confirming a scheduled SQL query, including the saved template, schedule, time zone, end date, schedule status, and failure alert.](../../assets/sql-data-prep/schedule-query.png)
 
 For detailed information about query schedules, recurrence settings, output datasets, and alerts, see [Query schedules](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules).
 
