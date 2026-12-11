@@ -1,10 +1,12 @@
 ---
-title: SQL Data Preparation in Coworker
-description: Learn how to use SQL Data Preparation in Coworker to generate, optimize, troubleshoot, and schedule SQL queries.
+title: Prepare and manage data with SQL
+description: Learn how to generate, preview, optimize, troubleshoot, and schedule SQL queries in Coworker using Data Distiller.
+keywords: Coworker, SQL, Data Distiller, Query Service, SQL data preparation, query scheduling
+solution: Experience Platform,CX Enterprise
 ---
-# SQL Data Preparation in Coworker
+# Prepare and manage data with SQL
 
-Use SQL Data Preparation in Coworker to perform common [Data Distiller](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview) tasks with natural-language prompts. You can generate SQL, troubleshoot or optimize an existing query, preview results, and schedule queries for recurring execution.
+Prepare and manage your Adobe Experience Platform data with SQL using natural-language prompts in Adobe CX Enterprise Coworker. Use SQL Data Preparation to generate, preview, optimize, troubleshoot, and schedule [Data Distiller](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview) queries in a conversation.
 
 >[!AVAILABILITY]
 >
@@ -38,27 +40,27 @@ You can use SQL Data Preparation for the following tasks:
 | **SQL error diagnosis and correction** | Diagnose errors in an existing SQL query, explain the root cause, and generate corrected SQL. |
 | **Query scheduling and alerts** | Save and schedule queries for recurring execution and configure supported query alerts. |
 
-## Use SQL Data Preparation in a conversation {#work-with-sql-data-preparation}
+## Prepare and manage SQL queries {#work-with-sql-data-preparation}
 
-You can combine SQL Data Preparation capabilities in the same Coworker conversation instead of treating them as separate workflows.
+Combine SQL Data Preparation capabilities in the same Coworker conversation to refine a query and schedule it for recurring execution.
 
 For example, you can:
 
 1. Describe the result you want and generate SQL.
-2. Preview up to five rows of query results.
+2. Preview the query results.
 3. Refine the query or ask questions about the generated SQL.
 4. Save the query.
 5. Schedule the query for recurring execution and configure alerts.
 
 Coworker can ask follow-up questions when additional information is required, such as identifying the appropriate dataset or confirming the time zone for a schedule.
 
-A query preview returns up to five rows. To run and work with queries directly in Experience Platform, see the [Query Editor UI guide](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide).
+A query preview returns up to five rows. To run a read-only query and retrieve more rows in Coworker, use [Execute Query](../data-insights/sql-execution.md).
 
 ![Coworker response showing a five-row preview of SQL query results and options to save the query as a template or schedule it for recurring execution.](./assets/sql-data-prep/query-preview.png)
 
 ### Generate SQL from natural language {#generate-sql}
 
-Use SQL authoring when you know the result or transformation you want to achieve but want Coworker to generate the corresponding SQL.
+Describe the result or data transformation you want to achieve, and ask Coworker to generate the corresponding SQL.
 
 To generate SQL from the correct data, Coworker can identify and validate the datasets involved. If your request does not provide enough information to identify the appropriate dataset, Coworker can ask follow-up questions before continuing.
 
@@ -66,15 +68,13 @@ For example:
 
 > Hi there! Using test_luma_web_events_1000, summarize customer engagement by event type. Show the event type, total events, and unique customers. Return one row per event type and sort the results by unique customers from highest to lowest.
 
-Coworker returns the generated SQL and can execute the query to provide a preview of the results.
+Coworker returns the generated SQL and can run the query to preview the results.
 
 ![Coworker response showing generated SQL for summarizing customer engagement by event type, followed by a table preview of total events and unique customers and an analysis of the results.](./assets/sql-data-prep/authoring-result.png)
 
-For information about creating and running queries directly in Experience Platform, see the [Query Editor UI guide](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide).
-
 ### Optimize existing SQL {#optimize-sql}
 
-Use SQL optimization when you already have a Data Distiller query and want to improve its performance without changing its intended results.
+To improve the performance of an existing Data Distiller query without changing its intended results, ask Coworker to optimize the SQL.
 
 You can ask Coworker to explain the changes, compare the original and optimized SQL, and provide validation or query-plan information.
 
@@ -113,7 +113,7 @@ For SQL syntax and supported commands, see the [Query Service SQL reference](htt
 
 ### Diagnose and fix SQL errors {#diagnose-sql-errors}
 
-Use SQL error diagnosis when an existing query fails and you need help identifying the cause and correcting the SQL.
+If an existing query fails, ask Coworker to identify the cause and correct the SQL.
 
 Coworker analyzes the query, identifies the cause of the error, explains the issue, and provides corrected SQL.
 
@@ -134,13 +134,13 @@ For example:
 >
 > The corrected query should use the appropriate product ID fields from both datasets.
 
-After correcting the query, you can ask Coworker to execute it and preview the results.
+After Coworker corrects the query, ask it to run the query and preview the results.
 
 ![Coworker response diagnosing an SQL query error caused by incorrect product ID field names and providing corrected SQL that uses the product_id fields.](./assets/sql-data-prep/diagnose-error.png)
 
 ### Schedule queries and configure alerts {#schedule-queries}
 
-After generating, correcting, or previewing a query, you can continue the conversation to save and schedule it for recurring execution.
+After you generate, correct, or preview a query, continue the conversation to save and schedule the query for recurring execution.
 
 For example:
 
@@ -156,7 +156,12 @@ For detailed information about query schedules, recurrence settings, output data
 
 ## Next steps {#next-steps}
 
-For more information about the Data Distiller and Query Service capabilities used by SQL Data Preparation, see the following documentation:
+To use your SQL queries in other Coworker workflows, see the following guides:
+
+- [Execute Query in Coworker](../data-insights/sql-execution.md) to run read-only SQL queries and inspect the results.
+- [Create an audience with SQL in Coworker](../audiences/create-audience.md) to define, create, and refresh audiences using data lake datasets.
+
+For more information about the underlying Data Distiller and Query Service capabilities, see the following guides:
 
 - [Data Distiller overview](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview)
 - [Query Editor UI guide](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide)
