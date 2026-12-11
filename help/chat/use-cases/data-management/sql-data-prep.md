@@ -72,7 +72,8 @@ For example:
 
 Coworker returns the generated SQL and can run the query to preview the results.
 
-![Coworker response showing generated SQL for summarizing customer engagement by event type, followed by a table preview of total events and unique customers and an analysis of the results.](../.../../assets/sql-data-prep/authoring-result.png)
+![Coworker response showing generated SQL for summarizing customer engagement by event type, followed by a table preview of total events and unique customers and an analysis of the results.](../../assets/sql-data-prep/authoring-result.png)
+
 
 ### Optimize existing SQL {#optimize-sql}
 
@@ -158,10 +159,10 @@ For detailed information about query schedules, recurrence settings, output data
 
 ## Next steps {#next-steps}
 
-To use your SQL queries in other Coworker workflows, see the following guides:
+<!-- To use your SQL queries in other Coworker workflows, see the following guides: -->
 
-- [Execute Query in Coworker](../data-insights/sql-execution.md) to run read-only SQL queries and inspect the results.
-- [Create an audience with SQL in Coworker](../audiences/create-audience.md) to define, create, and refresh audiences using data lake datasets.
+<!-- - [Execute Query in Coworker](../data-insights/sql-execution.md) to run read-only SQL queries and inspect the results. -->
+<!-- - [Create an audience with SQL in Coworker](../audiences/create-audience.md) to define, create, and refresh audiences using data lake datasets. -->
 
 For more information about the underlying Data Distiller and Query Service capabilities, see the following guides:
 
