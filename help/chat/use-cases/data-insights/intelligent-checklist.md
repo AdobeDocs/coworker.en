@@ -1,6 +1,26 @@
 ---
 title: Generate an Implementation Checklist in Coworker Projects
 description: Learn how Coworker Projects generates a pre-populated implementation checklist from your Implementation Guides plan, with steps you can assign and track.
+feature: AI Tools
+role: Admin, User
+level: Intermediate
+doc-type: Feature Video
+last-substantial-update: 2026-12-11T00:00:00.000Z
+jira: KT-23120
+TQID: 'https://experienceleague.adobe.com/BTDrc2qgK6s2ucJytSkMKL4VDkmeJLT6lvmhxy6I5dY'
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+feature_v2:
+  - id: 53154dd1-20f1-5a97-b9a7-235dbb8518a8
+    internal-label: Projects
+topic_v2:
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
 ---
 
 # Generate an implementation checklist with Coworker Projects
