@@ -28,6 +28,9 @@ Use this checklist to:
 
 * Introduce approval gates for steps that need sign-off before your team moves forward.
 
+## Plan a Customer Journey Analytics implementation: step-by-step plan
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
 
 ## Before you begin
 

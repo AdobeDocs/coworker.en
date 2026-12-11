@@ -30,6 +30,10 @@ Use this skill to:
 
 * Get an overall health check with a single prompt, no session ID or log required, that rolls up your configuration and a sample of recent sessions.
 
+## Plan, implement, and validate a Streaming Media implementation
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
+
 ## Before you begin
 
 <!-- FLAG: General access prerequisite is inferred, not stated explicitly in source docs. Per-mode inputs (session ID, log file) are directly sourced from Functional Requirements. -->
