@@ -125,6 +125,7 @@ autotag-review: '2026-12-07T23:10:33.149Z'
   - [Prompting best practices](./coworker-for-teams/prompting-best-practices.md)
   - [C2PA metadata](./coworker-for-teams/c2pa-metadata.md)
   - Connectors {#connectors}
+    - {hide-from-toc} [BigQuery](./coworker-for-teams/connectors/bigquery.md)
     - [Databricks](./coworker-for-teams/connectors/databricks.md)
     - [Hubspot](./coworker-for-teams/connectors/hubspot.md)
     - [Marketo Engage](./coworker-for-teams/connectors/marketo.md)
