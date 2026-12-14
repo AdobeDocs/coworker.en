@@ -104,7 +104,7 @@ autotag-review: '2026-12-07T23:10:33.149Z'
     - [Manage plugins for your org](./customizations/plugins/manage-plugins-for-your-org.md)
   - External connectors {#external-connectors}
     - {hide-from-toc} [Amazon Ads](./customizations/external-connectors/amazon-ads.md)
-    - {hide-from-toc} [Databricks Genie](./customizations/external-connectors/databricks-genie.md)
+    - {hide-from-toc} [Databricks Genie One](./customizations/external-connectors/databricks-genie.md)
     - {hide-from-toc} [Google Ads](./customizations/external-connectors/google-ads.md)
     - {hide-from-toc} [Google BigQuery](./customizations/external-connectors/google-bigquery.md)
     - {hide-from-toc} [Google Cloud Storage](./customizations/external-connectors/google-cloud-storage.md)
