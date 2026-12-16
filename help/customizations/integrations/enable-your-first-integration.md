@@ -12,6 +12,6 @@ product_v2:
 ---
 # Enable your first Coworker integration
 
-Learn how to connect an external MCP server to Adobe CX Enterprise Coworker, verify its available tools, and use them in a chat without leaving Coworker.
+Learn how to connect an external MCP server to Adobe CX Enterprise Coworker, verify its available tools, and use them in a chat without leaving Coworker. 
 
 >[!SLIDE](coworker-first-integration)
