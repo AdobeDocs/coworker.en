@@ -67,7 +67,7 @@ Use the interface and converse with Coworker Chat in the following 10 languages.
 - Japanese
 - Korean
 
-Content Localization has a separate [supported language list](#supported-translation-languages). Coworker checks supported translation pairs and locale variants when you request a translation.
+Content Localization has a separate [supported language list](#supported-translation-languages). Coworker checks supported source and target language pairs and locale variants when you request a translation.
 
 ## Conversation language behavior {#conversation-language-behavior}
 
@@ -105,7 +105,7 @@ Use a language from the supported language list when you interact with Coworker 
 
 Use Content Localization to translate text and rich text into one or more languages by asking in everyday language. Your translations can reflect your brand's voice, tone, and approved terminology. Each translation includes a quality score to help you review it. Translations are not final until you accept them.
 
-You can request several target languages in one conversation. Coworker checks the language pairs and asks for clarification when a target language has several variants.
+You can request several target languages in one conversation. Coworker checks the source and target language pairs and asks for clarification when a target language has several variants.
 
 ### Supported translation languages {#supported-translation-languages}
 
@@ -133,7 +133,7 @@ The Content Localization skill supports the following 21 languages.
 - Turkish
 - Ukrainian
 
-This list applies to Content Localization, not the product interface or Coworker Chat conversations. Coworker checks whether your requested language pairs are supported before translating.
+This list applies to Content Localization, not the product interface or Coworker Chat conversations. Coworker checks whether your requested source and target language pairs are supported before translating.
 
 ### Localization Profiles {#localization-profiles}
 
@@ -201,7 +201,7 @@ Provide your source content and target languages, then choose how to translate a
 
 1. Review the source language and target variants, and answer any clarification questions.
 
-   Coworker checks whether the language pairs are supported before translating.
+   Coworker checks whether the source and target language pairs are supported before translating.
 
 1. Tell Coworker whether to apply a **[!UICONTROL Localization Profile]** or translate without one.
 
