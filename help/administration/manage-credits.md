@@ -1,7 +1,7 @@
 ---
 title: Manage Credits in Coworker
 description: Learn how to view credit usage, set monthly credit limits for users, and understand alerts in Adobe CX Enterprise Coworker. Monitor consumption and control spending for your organization.
-last-substantial-update: '2026-12-02T00:00:00.000Z'
+last-substantial-update: 2026-12-18
 level: Beginner
 role: Admin
 product_v2:
@@ -44,7 +44,7 @@ Users who aren't administrators don't see **[!UICONTROL Admin settings]**.
 
 ## How credit management works {#how-credits-work}
 
-Each organization has a total number of license credits for its contract period. Coworker uses credits as people use it. Credit management gives administrators the following controls:
+Each organization has a total number of license credits for its annual license period. Coworker uses credits as people use it. Credit management gives administrators the following controls:
 
 * **Visibility:** See the licensed, consumed, and available credits for your organization, usage over time, and usage for each user.
 * **Limits:** Set a monthly credit limit for each user.
@@ -59,35 +59,37 @@ Limits are off by default. Until you set a limit, nothing changes for your users
 1. Open the profile menu and click **[!UICONTROL Admin settings]**.
 1. Click **[!UICONTROL Credits]**.
 
-   The **[!UICONTROL Credits]** page opens with two tabs: **[!UICONTROL Overview]** and **[!UICONTROL Credit usage]**.
+   The **[!UICONTROL Credits]** page opens with two tabs: **[!UICONTROL Overview]** and **[!UICONTROL Allocations]**.
 
    <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
 
 ## View credit usage {#view-credit-usage}
 
-Use the usage view to monitor consumption for your organization and for each user. Usage data refreshes within four hours, so recent activity might not appear yet.
+Use the usage view to monitor consumption for your organization and for each user. Usage data refreshes within two hours, so recent activity might not appear yet.
 
 1. [Open credit management](#open-credit-management).
 
-   ![Credits page showing contract usage, usage for the selected period, and usage charts.](./assets/credits-overview.png)
+   ![Credits page showing credits used for the selected period, usage for the selected period, and usage charts.](./assets/credits-overview.png)
 
-1. Click **[!UICONTROL Overview]**.
+1. On the [!UICONTROL Credits] page, click **[!UICONTROL Overview]**.
 1. Select a period type from the first dropdown menu, for example, **[!UICONTROL Month]**.
 1. Select a period by using the arrows or the second dropdown menu.
 
    All dates are in UTC. The page shows the date that the data runs through.
 
-1. Review **[!UICONTROL Contract usage]**, which shows your usage for the whole contract period.
+1. Review **[!UICONTROL Credits used]** and the date range shown beside or below it, which shows usage for the selected period. For example, **[!UICONTROL Credits used · Dec 1 – Dec 18]**.
 
-   * A progress bar shows the credits used out of your total contract credits, for example, 3,297 of 40,000 credits used (8%), and the credits remaining.
+   * A progress bar shows the credits used out of your total annual license credits and the credits remaining.
    * A status indicator shows whether you are within your limit, for example, **[!UICONTROL Within limit]**.
    * The data source (**[!UICONTROL License usage]**) and the date and time of the last update appear below the progress bar.
 
 1. Review the summary cards for the selected period.
 
-   * **[!UICONTROL Contract credits]** shows the credits included in your contract, with the start and end dates of the contract period.
-   * **[!UICONTROL Used]** shows the credits used in the selected period, with a comparison to the previous period.
-   * **[!UICONTROL Remaining]** shows the credits that remain in your contract, with the daily average usage for the selected period.
+   * In **[!UICONTROL Month]** view, the second card is **[!UICONTROL Even monthly split]**. It shows the suggested even monthly amount derived from your annual license credits. This amount is a suggestion, not a limit.
+   * **[!UICONTROL Used]** shows the credits used in the selected period, with a comparison to the previous period. In **[!UICONTROL Year]** view, this card also shows the daily average usage.
+   * In **[!UICONTROL Month]** view, **[!UICONTROL Remaining this month]** shows the credits remaining in the selected month.
+
+   Credits are licensed annually. In **[!UICONTROL Month]** and **[!UICONTROL Quarter]** views, a banner explains that the monthly amount is an even split and is only a suggestion, not a limit. Use the banner to interpret the remaining amount for the selected period; it does not represent a credit limit.
 
    Consumed credits reset on the anniversary of your license start date. Unused credits don't carry over.
 
@@ -95,11 +97,11 @@ Use the usage view to monitor consumption for your organization and for each use
 
    * **[!UICONTROL Cumulative usage]** shows the running total of credits used in the selected period.
    * **[!UICONTROL Daily usage]** shows the credits used each day in the selected period. A dashed line shows the daily average.
-   * **[!UICONTROL Monthly totals]** shows the credits used in each month of your contract period. Select a month to view it. The first month can cover only part of the month if your contract period starts partway through it.
+   * **[!UICONTROL Monthly totals]** shows the credits used in each month of your annual license period. Select a month to view it. The first month can cover only part of the month if your license period starts partway through it.
 
-   <!-- FLAG: Confirm the other period types in the first dropdown menu, whether "Used" compares to the same days of the previous month, and whether the "Within limit" status refers to the contract limit or user limits. -->
+   <!-- FLAG: Confirm the other period types in the first dropdown menu and whether "Used" compares to the same days of the previous month. -->
 
-1. Click **[!UICONTROL Credit usage]**.
+1. Click **[!UICONTROL Allocations]**.
 1. Review the table of users.
 
    The page shows the date that usage resets and the date and time that the limits were last updated. The table has the following columns.
@@ -126,12 +128,12 @@ To go to the limit settings, click **[!UICONTROL Manage limits]** on the **[!UIC
 
 ## Set monthly credit limits {#set-credit-limits}
 
-Set a monthly credit limit to control how many credits each user can spend. You can set limits for one user, a selection of users, or all users. Limits reset at the start of each calendar month (UTC), independent of your contract period. The **[!UICONTROL Credit usage]** tab shows the date of the next reset.
+Set a monthly credit limit to control how many credits each user can spend. You can set limits for one user, a selection of users, or all users. Limits reset at the start of each calendar month (UTC), independent of your annual license period. The **[!UICONTROL Allocations]** tab shows the date of the next reset.
 
 1. [Open credit management](#open-credit-management).
-1. Click **[!UICONTROL Credit usage]**.
+1. Click **[!UICONTROL Allocations]**.
 
-   ![Credit usage tab showing the table of users with their monthly limits and the Set limit for all users button.](./assets/credit-usage.png)
+   ![Allocations tab showing the table of users with their monthly limits and the Set limit for all users button.](./assets/credits-allocation.png)
 
    The table lists users and technical (service) accounts that have access to Coworker. Users who are blocked from Coworker aren't eligible and don't receive credits.
 
@@ -147,7 +149,6 @@ Set a monthly credit limit to control how many credits each user can spend. You 
 
 1. Choose one of the following options.
 
-   * **[!UICONTROL Suggested limit]:** Coworker calculates a monthly limit for each user. For details, see [How the suggested limit is calculated](#suggested-limit).
    * **[!UICONTROL Custom limit]:** Enter the number of credits that the selected users can spend each month. For example, enter 100 to limit 50 selected users to 100 credits per month each. Enter 0 to let a user open Coworker but block them from submitting prompts.
    * **[!UICONTROL No limit]:** Exempt the selected users from the limit. Their usage is still tracked. Use this option for users who need to explore what Coworker can do, such as executives or administrators.
 
@@ -156,15 +157,9 @@ Set a monthly credit limit to control how many credits each user can spend. You 
 1. Review the summary of your selection.
 1. Click **[!UICONTROL Apply]**.
 
-   The users list now shows the monthly limit for each selected user. New users get the default limit from their first use, if you set one.
+   The users list now shows the monthly limit for each selected user.
 
    <!-- TODO: Add screenshot of the limit options and review summary. -->
-
-### How the suggested limit is calculated {#suggested-limit}
-
-The suggested limit divides the credits you have available each month by the number of eligible users, and rounds the result to the nearest 100 credits. Available credits each month are your remaining credits for the current contract period divided by the months left in the contract. Eligible users are users who have access to Coworker and aren't exempt. Coworker recalculates the suggestion when your contract renews.
-
-<!-- FLAG: PRD: (Licensed - Consumed) / months left / eligible users, rounded to ~100. Confirm the UI shows the inputs and the result, and confirm the 1x to 10x multiplier if it ships in December. -->
 
 ## Understand alerts and limits {#alerts-and-enforcement}
 
