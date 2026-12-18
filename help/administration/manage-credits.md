@@ -31,8 +31,6 @@ Use credit management in Adobe CX Enterprise Coworker to see how many credits yo
 >
 >Credit management is rolling out gradually. If you don't see **[!UICONTROL Credits]** in **[!UICONTROL Admin settings]**, your organization doesn't have it yet.
 
-<!-- FLAG: PRD says the Credits page is shown only to allowlisted orgs (feature flag). Confirm the customer-facing wording of this note. -->
-
 ## Before you begin {#before-you-begin}
 
 You must be a Coworker administrator to view credit usage or set credit limits. You don't need an Adobe Experience Platform license to use credit management.
@@ -61,8 +59,6 @@ Limits are off by default. Until you set a limit, nothing changes for your users
 
    The **[!UICONTROL Credits]** page opens with two tabs: **[!UICONTROL Overview]** and **[!UICONTROL Allocations]**.
 
-   <!-- TODO: Add screenshot of Admin settings with the Credits card highlighted. -->
-
 ## View credit usage {#view-credit-usage}
 
 Use the usage view to monitor consumption for your organization and for each user. Usage data refreshes within two hours, so recent activity might not appear yet.
@@ -89,7 +85,7 @@ Use the usage view to monitor consumption for your organization and for each use
    * **[!UICONTROL Used]** shows the credits used in the selected period, with a comparison to the previous period. In **[!UICONTROL Year]** view, this card also shows the daily average usage.
    * In **[!UICONTROL Month]** view, **[!UICONTROL Remaining this month]** shows the credits remaining in the selected month.
 
-   Credits are licensed annually. In **[!UICONTROL Month]** and **[!UICONTROL Quarter]** views, a banner explains that the monthly amount is an even split and is only a suggestion, not a limit. Use the banner to interpret the remaining amount for the selected period; it does not represent a credit limit.
+   Credits are licensed annually. In **[!UICONTROL Month]** and **[!UICONTROL Quarter]** views, a banner explains that the monthly amount is an even split and is only a suggestion, not a limit. Use the banner to interpret the remaining amount for the selected period. It does not represent a credit limit.
 
    Consumed credits reset on the anniversary of your license start date. Unused credits don't carry over.
 
@@ -152,14 +148,10 @@ Set a monthly credit limit to control how many credits each user can spend. You 
    * **[!UICONTROL Custom limit]:** Enter the number of credits that the selected users can spend each month. For example, enter 100 to limit 50 selected users to 100 credits per month each. Enter 0 to let a user open Coworker but block them from submitting prompts.
    * **[!UICONTROL No limit]:** Exempt the selected users from the limit. Their usage is still tracked. Use this option for users who need to explore what Coworker can do, such as executives or administrators.
 
-   <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
-
 1. Review the summary of your selection.
 1. Click **[!UICONTROL Apply]**.
 
    The users list now shows the monthly limit for each selected user.
-
-   <!-- TODO: Add screenshot of the limit options and review summary. -->
 
 ## Understand alerts and limits {#alerts-and-enforcement}
 
@@ -177,8 +169,6 @@ Keep the following in mind:
 * The weekly summary is sent on Monday at 09:00 UTC. It shows the number of users at 80% or more of their limit and the number at 100%, with no individual names. You can't change the day or time.
 * Notifications go to the channels each person selected in their notification preferences. Users and administrators don't receive a dedicated email.
 * Alerts at the organization level, for example when your whole organization reaches 80% of its licensed credits, aren't available yet.
-
-<!-- FLAG: PRD A4 and E1. Confirm the blocked-user message text (PRD: under review), and that the Monday 09:00 UTC default is customer-facing. -->
 
 When a user is blocked, they can open a dialog that lists your organization's administrators with their names and email addresses. To let the user continue, [raise or remove their monthly limit](#set-credit-limits).
 
