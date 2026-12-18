@@ -71,7 +71,7 @@ Use the usage view to monitor consumption for your organization and for each use
 
    ![Credits page showing credits used for the selected period, usage for the selected period, and usage charts.](./assets/credits-overview.png)
 
-1. Click **[!UICONTROL Overview]**.
+1. On the [!UICONTROL Credits] page, click **[!UICONTROL Overview]**.
 1. Select a period type from the first dropdown menu, for example, **[!UICONTROL Month]**.
 1. Select a period by using the arrows or the second dropdown menu.
 
@@ -133,7 +133,7 @@ Set a monthly credit limit to control how many credits each user can spend. You 
 1. [Open credit management](#open-credit-management).
 1. Click **[!UICONTROL Allocations]**.
 
-   ![Allocations tab showing the table of users with their monthly limits and the Set limit for all users button.](./assets/credit-usage.png)
+   ![Allocations tab showing the table of users with their monthly limits and the Set limit for all users button.](./assets/credits-allocation.png)
 
    The table lists users and technical (service) accounts that have access to Coworker. Users who are blocked from Coworker aren't eligible and don't receive credits.
 
